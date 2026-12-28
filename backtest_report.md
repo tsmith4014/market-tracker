@@ -1,6 +1,6 @@
 # Market Tracker Backtest Report
 
-_Generated: 2026-12-25T05:53:59+00:00_
+_Generated: 2026-12-28T06:06:15+00:00_
 
 ## Data Sources
 
@@ -10,103 +10,100 @@ _Generated: 2026-12-25T05:53:59+00:00_
 
 ## Data Freshness
 
-- Rows: **92,861**
+- Rows: **92,864**
 - Symbols: **161**
-- Date range: **2024-08-05** to **2026-12-25**
+- Date range: **2024-08-05** to **2026-12-28**
 
 ## Latest Signals
 
 | symbol     | date                |         close |   composite_score | signal   | data_source   |
 |:-----------|:--------------------|--------------:|------------------:|:---------|:--------------|
 | AAPL       | 2026-12-24 00:00:00 |   345.67      |         45        | LONG     | Yahoo Finance |
-| ALGO-USD   | 2026-12-25 00:00:00 |     0.11146   |         64.75     | LONG     | Kraken API    |
+| ALGO-USD   | 2026-12-28 00:00:00 |     0.1034    |         59.25     | LONG     | Kraken API    |
 | AVGO       | 2026-12-24 00:00:00 |   398.38      |         58        | LONG     | Yahoo Finance |
 | BLK        | 2026-12-24 00:00:00 |  1142.03      |         43        | LONG     | Yahoo Finance |
 | CMCSA      | 2026-12-24 00:00:00 |    27.36      |         81.0833   | LONG     | Yahoo Finance |
 | CSCO       | 2026-12-24 00:00:00 |   133.23      |         56.8333   | LONG     | Yahoo Finance |
 | DIS        | 2026-12-24 00:00:00 |   136.27      |         56.5      | LONG     | Yahoo Finance |
-| DXY-INDEX  | 2026-12-24 00:00:00 |   106.06      |         59.4086   | LONG     | Yahoo Finance |
+| DXY-INDEX  | 2026-12-28 00:00:00 |   106.343     |         68.2796   | LONG     | Yahoo Finance |
 | IBM        | 2026-12-24 00:00:00 |   284.53      |         71.5833   | LONG     | Yahoo Finance |
-| LTC-USD    | 2026-12-25 00:00:00 |    42.51      |         32.6667   | LONG     | Kraken API    |
+| LTC-USD    | 2026-12-28 00:00:00 |    41.56      |         32.6667   | LONG     | Kraken API    |
 | META       | 2026-12-24 00:00:00 |   736.89      |         73.5      | LONG     | Yahoo Finance |
 | MU         | 2026-12-24 00:00:00 |   760.19      |         41.4167   | LONG     | Yahoo Finance |
 | NFLX       | 2026-12-24 00:00:00 |    65.59      |         33.5      | LONG     | Yahoo Finance |
 | ORCL       | 2026-12-24 00:00:00 |   120.04      |         31.5      | LONG     | Yahoo Finance |
-| PEPE-USD   | 2026-12-25 00:00:00 |     3.915e-06 |         76.9167   | LONG     | Kraken API    |
 | SPY        | 2026-12-24 00:00:00 |   740.23      |         55.6667   | LONG     | Yahoo Finance |
 | VTI        | 2026-12-24 00:00:00 |   364.72      |         55.6667   | LONG     | Yahoo Finance |
 | VZ         | 2026-12-24 00:00:00 |    51.29      |         62.5      | LONG     | Yahoo Finance |
 | XLC        | 2026-12-24 00:00:00 |   118.03      |         64.25     | LONG     | Yahoo Finance |
 | XLY        | 2026-12-24 00:00:00 |   119.01      |         46.6667   | LONG     | Yahoo Finance |
-| AAVE-USD   | 2026-12-25 00:00:00 |    95.01      |         14.75     | NEUTRAL  | Kraken API    |
+| AAVE-USD   | 2026-12-28 00:00:00 |    93.39      |         24        | NEUTRAL  | Kraken API    |
 | ABBV       | 2026-12-24 00:00:00 |   292.62      |         58.0833   | NEUTRAL  | Yahoo Finance |
-| ADA-USD    | 2026-12-25 00:00:00 |     0.13233   |         27.6667   | NEUTRAL  | Kraken API    |
+| ADA-USD    | 2026-12-28 00:00:00 |     0.123665  |         -7.08333  | NEUTRAL  | Kraken API    |
 | ADBE       | 2026-12-24 00:00:00 |   209.3       |        -14.5      | NEUTRAL  | Yahoo Finance |
 | AGG        | 2026-12-24 00:00:00 |    95.39      |        -61.3333   | NEUTRAL  | Yahoo Finance |
 | AMAT       | 2026-12-24 00:00:00 |   297.52      |        -40.9167   | NEUTRAL  | Yahoo Finance |
 | AMD        | 2026-12-24 00:00:00 |   481.1       |         32.4167   | NEUTRAL  | Yahoo Finance |
 | AMGN       | 2026-12-24 00:00:00 |   476.44      |         29.6667   | NEUTRAL  | Yahoo Finance |
 | AMZN       | 2026-12-24 00:00:00 |   274.21      |         48.75     | NEUTRAL  | Yahoo Finance |
-| APT-USD    | 2026-12-25 00:00:00 |     0.3572    |         16.4167   | NEUTRAL  | Kraken API    |
-| ARB-USD    | 2026-12-25 00:00:00 |     0.1086    |         14.4167   | NEUTRAL  | Kraken API    |
+| APT-USD    | 2026-12-28 00:00:00 |     0.3308    |         -9.25     | NEUTRAL  | Kraken API    |
+| ARB-USD    | 2026-12-28 00:00:00 |     0.0985    |         -9.25     | NEUTRAL  | Kraken API    |
 | ARKK       | 2026-12-24 00:00:00 |    77.2       |         16.0833   | NEUTRAL  | Yahoo Finance |
-| ATOM-USD   | 2026-12-25 00:00:00 |     0.9677    |        -16.6667   | NEUTRAL  | Kraken API    |
-| AVAX-USD   | 2026-12-25 00:00:00 |     5.982     |         28        | NEUTRAL  | Kraken API    |
+| ATOM-USD   | 2026-12-28 00:00:00 |     0.9115    |        -18.6667   | NEUTRAL  | Kraken API    |
+| AVAX-USD   | 2026-12-28 00:00:00 |     5.617     |         -7.25     | NEUTRAL  | Kraken API    |
 | BA         | 2026-12-24 00:00:00 |   162.22      |        -27.75     | NEUTRAL  | Yahoo Finance |
 | BAC        | 2026-12-24 00:00:00 |    47.45      |         12.1667   | NEUTRAL  | Yahoo Finance |
-| BCH-USD    | 2026-12-25 00:00:00 |   185.94      |          2.58333  | NEUTRAL  | Kraken API    |
+| BCH-USD    | 2026-12-28 00:00:00 |   182.48      |         -7.25     | NEUTRAL  | Kraken API    |
 | BITO       | 2026-12-24 00:00:00 |    13.1       |          6.41667  | NEUTRAL  | Yahoo Finance |
 | BND        | 2026-12-24 00:00:00 |    70.76      |        -61.3333   | NEUTRAL  | Yahoo Finance |
-| BONK-USD   | 2026-12-25 00:00:00 |     1.985e-06 |         22        | NEUTRAL  | Kraken API    |
-| BTC-USD    | 2026-12-25 00:00:00 | 49647.6       |          2.66667  | NEUTRAL  | Kraken API    |
+| BONK-USD   | 2026-12-28 00:00:00 |     1.87e-06  |         -1.5      | NEUTRAL  | Kraken API    |
 | C          | 2026-12-24 00:00:00 |   112.22      |        -21.6667   | NEUTRAL  | Yahoo Finance |
 | CAT        | 2026-12-24 00:00:00 |   588.78      |         -8.75     | NEUTRAL  | Yahoo Finance |
 | CL         | 2026-12-24 00:00:00 |    96.31      |          5.16667  | NEUTRAL  | Yahoo Finance |
-| COMP-USD   | 2026-12-25 00:00:00 |    10.18      |        -22        | NEUTRAL  | Kraken API    |
+| COMP-USD   | 2026-12-28 00:00:00 |     9.69      |        -20.6667   | NEUTRAL  | Kraken API    |
 | COP        | 2026-12-24 00:00:00 |   136.24      |         19.5833   | NEUTRAL  | Yahoo Finance |
 | COST       | 2026-12-24 00:00:00 |  1051.81      |          5.16667  | NEUTRAL  | Yahoo Finance |
-| CRV-USD    | 2026-12-25 00:00:00 |     0.13565   |         -8.33333  | NEUTRAL  | Kraken API    |
+| CRV-USD    | 2026-12-28 00:00:00 |     0.12963   |        -14.3333   | NEUTRAL  | Kraken API    |
 | CVX        | 2026-12-24 00:00:00 |   209.73      |         25.3333   | NEUTRAL  | Yahoo Finance |
-| DASH-USD   | 2026-12-25 00:00:00 |    30.452     |          9.66667  | NEUTRAL  | Kraken API    |
+| DASH-USD   | 2026-12-28 00:00:00 |    28.853     |        -10.8333   | NEUTRAL  | Kraken API    |
 | DBC        | 2026-12-24 00:00:00 |    28.3       |        -53.6667   | NEUTRAL  | Yahoo Finance |
 | DE         | 2026-12-24 00:00:00 |   641.24      |         -7.66667  | NEUTRAL  | Yahoo Finance |
 | DIA        | 2026-12-24 00:00:00 |   504.53      |        -25.4167   | NEUTRAL  | Yahoo Finance |
-| DOGE-USD   | 2026-12-25 00:00:00 |     0.0503975 |         27.6667   | NEUTRAL  | Kraken API    |
-| DOT-USD    | 2026-12-25 00:00:00 |     0.5641    |          8        | NEUTRAL  | Kraken API    |
+| DOGE-USD   | 2026-12-28 00:00:00 |     0.0475322 |         -7        | NEUTRAL  | Kraken API    |
+| DOT-USD    | 2026-12-28 00:00:00 |     0.5258    |        -11.6667   | NEUTRAL  | Kraken API    |
 | EEM        | 2026-12-24 00:00:00 |    57.11      |        -47.25     | NEUTRAL  | Yahoo Finance |
 | EFA        | 2026-12-24 00:00:00 |   100.62      |        -25.4167   | NEUTRAL  | Yahoo Finance |
 | EOG        | 2026-12-24 00:00:00 |   147.72      |         25        | NEUTRAL  | Yahoo Finance |
-| ETC-USD    | 2026-12-25 00:00:00 |     5.018     |         27.6667   | NEUTRAL  | Kraken API    |
-| ETH-USD    | 2026-12-25 00:00:00 |  1572.08      |         15.25     | NEUTRAL  | Kraken API    |
+| ETC-USD    | 2026-12-28 00:00:00 |     4.75      |          2.5      | NEUTRAL  | Kraken API    |
+| ETH-USD    | 2026-12-28 00:00:00 |  1554         |         -2.66667  | NEUTRAL  | Kraken API    |
 | EWJ        | 2026-12-24 00:00:00 |    89.87      |        -32.6667   | NEUTRAL  | Yahoo Finance |
 | FCX        | 2026-12-24 00:00:00 |    51.18      |        -47.5833   | NEUTRAL  | Yahoo Finance |
-| FET-USD    | 2026-12-25 00:00:00 |     0.082     |         -8        | NEUTRAL  | Kraken API    |
-| FIL-USD    | 2026-12-25 00:00:00 |     0.4464    |         25.6667   | NEUTRAL  | Kraken API    |
+| FET-USD    | 2026-12-28 00:00:00 |     0.075     |        -10.5      | NEUTRAL  | Kraken API    |
+| FIL-USD    | 2026-12-28 00:00:00 |     0.4243    |          2.16667  | NEUTRAL  | Kraken API    |
 | FXI        | 2026-12-24 00:00:00 |    31.77      |          6.91667  | NEUTRAL  | Yahoo Finance |
 | GDX        | 2026-12-24 00:00:00 |    77.72      |        -49.1667   | NEUTRAL  | Yahoo Finance |
 | GDXJ       | 2026-12-24 00:00:00 |    94.59      |        -31.1667   | NEUTRAL  | Yahoo Finance |
 | GE         | 2026-12-24 00:00:00 |   360.12      |         50.9167   | NEUTRAL  | Yahoo Finance |
 | GLD        | 2026-12-24 00:00:00 |   332.44      |        -48.9167   | NEUTRAL  | Yahoo Finance |
 | GOOGL      | 2026-12-24 00:00:00 |   292.91      |          0.916667 | NEUTRAL  | Yahoo Finance |
-| GRT-USD    | 2026-12-25 00:00:00 |     0.01416   |        -13.4167   | NEUTRAL  | Kraken API    |
+| GRT-USD    | 2026-12-28 00:00:00 |     0.01331   |        -15.4167   | NEUTRAL  | Kraken API    |
 | GS         | 2026-12-24 00:00:00 |   819.19      |        -15.25     | NEUTRAL  | Yahoo Finance |
-| HBAR-USD   | 2026-12-25 00:00:00 |     0.0482    |         20.1667   | NEUTRAL  | Kraken API    |
+| HBAR-USD   | 2026-12-28 00:00:00 |     0.04558   |        -23.4167   | NEUTRAL  | Kraken API    |
 | HON        | 2026-12-24 00:00:00 |   234.48      |         31.0833   | NEUTRAL  | Yahoo Finance |
 | HYG        | 2026-12-24 00:00:00 |    76.37      |         -2.58333  | NEUTRAL  | Yahoo Finance |
 | IBIT       | 2026-12-24 00:00:00 |    28.1       |          2.91667  | NEUTRAL  | Yahoo Finance |
-| ICP-USD    | 2026-12-25 00:00:00 |     1.469     |        -17        | NEUTRAL  | Kraken API    |
 | IEF        | 2026-12-24 00:00:00 |    90.73      |        -58.5833   | NEUTRAL  | Yahoo Finance |
 | IEMG       | 2026-12-24 00:00:00 |    69.53      |        -45.5      | NEUTRAL  | Yahoo Finance |
-| INJ-USD    | 2026-12-25 00:00:00 |     5.16      |         16.6667   | NEUTRAL  | Kraken API    |
+| INJ-USD    | 2026-12-28 00:00:00 |     4.958     |         -1.83333  | NEUTRAL  | Kraken API    |
 | INTC       | 2026-12-24 00:00:00 |    57.07      |        -33.25     | NEUTRAL  | Yahoo Finance |
 | INTU       | 2026-12-24 00:00:00 |   284.41      |          2.41667  | NEUTRAL  | Yahoo Finance |
 | ITA        | 2026-12-24 00:00:00 |    75.85      |         47.6667   | NEUTRAL  | Yahoo Finance |
 | IWM        | 2026-12-24 00:00:00 |   268.07      |        -23        | NEUTRAL  | Yahoo Finance |
 | JPM        | 2026-12-24 00:00:00 |   311.5       |        -11        | NEUTRAL  | Yahoo Finance |
 | KO         | 2026-12-24 00:00:00 |    94.07      |          8.5      | NEUTRAL  | Yahoo Finance |
-| LDO-USD    | 2026-12-25 00:00:00 |     0.2197    |         27.4167   | NEUTRAL  | Kraken API    |
+| LDO-USD    | 2026-12-28 00:00:00 |     0.2161    |         23.6667   | NEUTRAL  | Kraken API    |
 | LIN        | 2026-12-24 00:00:00 |   508.25      |          5.16667  | NEUTRAL  | Yahoo Finance |
-| LINK-USD   | 2026-12-25 00:00:00 |     7.95172   |         29.6667   | NEUTRAL  | Kraken API    |
+| LINK-USD   | 2026-12-28 00:00:00 |     7.60344   |          7.66667  | NEUTRAL  | Kraken API    |
 | LLY        | 2026-12-24 00:00:00 |  1349.81      |         -1.83333  | NEUTRAL  | Yahoo Finance |
 | LRCX       | 2026-12-24 00:00:00 |   179.05      |        -40.9167   | NEUTRAL  | Yahoo Finance |
 | MCD        | 2026-12-24 00:00:00 |   287.03      |         47.25     | NEUTRAL  | Yahoo Finance |
@@ -114,43 +111,43 @@ _Generated: 2026-12-25T05:53:59+00:00_
 | MRK        | 2026-12-24 00:00:00 |   138.86      |        -12.9167   | NEUTRAL  | Yahoo Finance |
 | MS         | 2026-12-24 00:00:00 |   168.66      |        -11        | NEUTRAL  | Yahoo Finance |
 | MSFT       | 2026-12-24 00:00:00 |   466.63      |         24.9167   | NEUTRAL  | Yahoo Finance |
-| NEAR-USD   | 2026-12-25 00:00:00 |     2.275     |        -22.3333   | NEUTRAL  | Kraken API    |
+| NEAR-USD   | 2026-12-28 00:00:00 |     2.1362    |        -21.5      | NEUTRAL  | Kraken API    |
 | NEM        | 2026-12-24 00:00:00 |   108.69      |         -7.16667  | NEUTRAL  | Yahoo Finance |
 | NOW        | 2026-12-24 00:00:00 |    80.26      |        -16.5      | NEUTRAL  | Yahoo Finance |
 | NVDA       | 2026-12-24 00:00:00 |   141.83      |          0.666667 | NEUTRAL  | Yahoo Finance |
-| OP-USD     | 2026-12-25 00:00:00 |     0.06588   |         27.6667   | NEUTRAL  | Kraken API    |
+| OP-USD     | 2026-12-28 00:00:00 |     0.06036   |          2        | NEUTRAL  | Kraken API    |
 | OXY        | 2026-12-24 00:00:00 |    52.54      |        -21.6667   | NEUTRAL  | Yahoo Finance |
 | PEP        | 2026-12-24 00:00:00 |   141.93      |         49.3333   | NEUTRAL  | Yahoo Finance |
+| PEPE-USD   | 2026-12-28 00:00:00 |     3.76e-06  |          9.16667  | NEUTRAL  | Kraken API    |
 | PG         | 2026-12-24 00:00:00 |   176.49      |         38.25     | NEUTRAL  | Yahoo Finance |
 | PM         | 2026-12-24 00:00:00 |   184.37      |         -5.66667  | NEUTRAL  | Yahoo Finance |
-| POL-USD    | 2026-12-25 00:00:00 |     0.05739   |        -16.6667   | NEUTRAL  | Kraken API    |
+| POL-USD    | 2026-12-28 00:00:00 |     0.05596   |        -18.6667   | NEUTRAL  | Kraken API    |
 | QCOM       | 2026-12-24 00:00:00 |   164.86      |         -8.58333  | NEUTRAL  | Yahoo Finance |
 | QQQ        | 2026-12-24 00:00:00 |   680.84      |         46.8333   | NEUTRAL  | Yahoo Finance |
-| RENDER-USD | 2026-12-25 00:00:00 |     1.055     |        -15.1667   | NEUTRAL  | Kraken API    |
+| RENDER-USD | 2026-12-28 00:00:00 |     0.995     |        -25.25     | NEUTRAL  | Kraken API    |
 | RTX        | 2026-12-24 00:00:00 |   211.38      |         40.5833   | NEUTRAL  | Yahoo Finance |
 | SBUX       | 2026-12-24 00:00:00 |   106.66      |         -4.58333  | NEUTRAL  | Yahoo Finance |
 | SCHW       | 2026-12-24 00:00:00 |    95.54      |         25.0833   | NEUTRAL  | Yahoo Finance |
-| SHIB-USD   | 2026-12-25 00:00:00 |     3.25e-06  |         -1.25     | NEUTRAL  | Kraken API    |
+| SHIB-USD   | 2026-12-28 00:00:00 |     3.076e-06 |        -13.9167   | NEUTRAL  | Kraken API    |
 | SHY        | 2026-12-24 00:00:00 |    81.13      |        -58.5833   | NEUTRAL  | Yahoo Finance |
-| SKY-USD    | 2026-12-25 00:00:00 |     0.04386   |        -17.8333   | NEUTRAL  | Kraken API    |
+| SKY-USD    | 2026-12-28 00:00:00 |     0.0444    |         -8.25     | NEUTRAL  | Kraken API    |
 | SLB        | 2026-12-24 00:00:00 |    47.03      |        -21.6667   | NEUTRAL  | Yahoo Finance |
 | SLV        | 2026-12-24 00:00:00 |    38.3       |        -50.4167   | NEUTRAL  | Yahoo Finance |
 | SMH        | 2026-12-24 00:00:00 |   448.65      |        -10.25     | NEUTRAL  | Yahoo Finance |
-| SNX-USD    | 2026-12-25 00:00:00 |     0.1179    |         -4.16667  | NEUTRAL  | Kraken API    |
-| SOL-USD    | 2026-12-25 00:00:00 |    61.6       |         29.6667   | NEUTRAL  | Kraken API    |
+| SNX-USD    | 2026-12-28 00:00:00 |     0.1136    |         -3.33333  | NEUTRAL  | Kraken API    |
 | SOXX       | 2026-12-24 00:00:00 |   141.76      |         -1.25     | NEUTRAL  | Yahoo Finance |
-| SUSHI-USD  | 2026-12-25 00:00:00 |     0.1334    |         18.4167   | NEUTRAL  | Kraken API    |
+| SUSHI-USD  | 2026-12-28 00:00:00 |     0.1277    |         -9        | NEUTRAL  | Kraken API    |
 | T          | 2026-12-24 00:00:00 |    24.44      |         49.25     | NEUTRAL  | Yahoo Finance |
 | TGT        | 2026-12-24 00:00:00 |   157.95      |        -12.0833   | NEUTRAL  | Yahoo Finance |
-| TIA-USD    | 2026-12-25 00:00:00 |     0.2442    |         -8.5      | NEUTRAL  | Kraken API    |
+| TIA-USD    | 2026-12-28 00:00:00 |     0.2334    |         -3.33333  | NEUTRAL  | Kraken API    |
 | TLT        | 2026-12-24 00:00:00 |    79.67      |        -66.75     | NEUTRAL  | Yahoo Finance |
 | TMO        | 2026-12-24 00:00:00 |   728.27      |         59.9167   | NEUTRAL  | Yahoo Finance |
 | TMUS       | 2026-12-24 00:00:00 |   172.89      |         12.8333   | NEUTRAL  | Yahoo Finance |
-| TRX-USD    | 2026-12-25 00:00:00 |     0.285762  |         -0.666667 | NEUTRAL  | Kraken API    |
+| TRX-USD    | 2026-12-28 00:00:00 |     0.285156  |          9.5      | NEUTRAL  | Kraken API    |
 | TSLA       | 2026-12-24 00:00:00 |   393.52      |         30.9167   | NEUTRAL  | Yahoo Finance |
 | TXN        | 2026-12-24 00:00:00 |   293.69      |         43.0833   | NEUTRAL  | Yahoo Finance |
 | UNH        | 2026-12-24 00:00:00 |   350.35      |        -45.4167   | NEUTRAL  | Yahoo Finance |
-| UNI-USD    | 2026-12-25 00:00:00 |     4.5214    |         22.3333   | NEUTRAL  | Kraken API    |
+| UNI-USD    | 2026-12-28 00:00:00 |     4.4985    |         20.3333   | NEUTRAL  | Kraken API    |
 | UPS        | 2026-12-24 00:00:00 |   115.13      |         40.75     | NEUTRAL  | Yahoo Finance |
 | USO        | 2026-12-24 00:00:00 |   136.02      |        -15.9167   | NEUTRAL  | Yahoo Finance |
 | VEA        | 2026-12-24 00:00:00 |    66.49      |        -32.5      | NEUTRAL  | Yahoo Finance |
@@ -158,26 +155,29 @@ _Generated: 2026-12-25T05:53:59+00:00_
 | VNQ        | 2026-12-24 00:00:00 |    98.04      |         56.5833   | NEUTRAL  | Yahoo Finance |
 | VWO        | 2026-12-24 00:00:00 |    52.53      |        -51.6667   | NEUTRAL  | Yahoo Finance |
 | WFC        | 2026-12-24 00:00:00 |    79.84      |         -4.75     | NEUTRAL  | Yahoo Finance |
-| WIF-USD    | 2026-12-25 00:00:00 |     0.1163    |         20.1667   | NEUTRAL  | Kraken API    |
+| WIF-USD    | 2026-12-28 00:00:00 |     0.1098    |        -14.5833   | NEUTRAL  | Kraken API    |
 | WMT        | 2026-12-24 00:00:00 |   124.71      |         12.0833   | NEUTRAL  | Yahoo Finance |
 | XBI        | 2026-12-24 00:00:00 |   157.14      |          5.41667  | NEUTRAL  | Yahoo Finance |
 | XLE        | 2026-12-24 00:00:00 |    62.08      |         -0.166667 | NEUTRAL  | Yahoo Finance |
 | XLF        | 2026-12-24 00:00:00 |    56.1       |         37.5      | NEUTRAL  | Yahoo Finance |
 | XLI        | 2026-12-24 00:00:00 |   169.66      |         30.1667   | NEUTRAL  | Yahoo Finance |
 | XLK        | 2026-12-24 00:00:00 |   167.56      |         -4.83333  | NEUTRAL  | Yahoo Finance |
-| XLM-USD    | 2026-12-25 00:00:00 |     0.1202    |        -18.75     | NEUTRAL  | Kraken API    |
+| XLM-USD    | 2026-12-28 00:00:00 |     0.11169   |        -54.9167   | NEUTRAL  | Kraken API    |
 | XLP        | 2026-12-24 00:00:00 |    89.01      |        -24.0833   | NEUTRAL  | Yahoo Finance |
 | XLU        | 2026-12-24 00:00:00 |    43.69      |         14.5      | NEUTRAL  | Yahoo Finance |
 | XLV        | 2026-12-24 00:00:00 |   181.48      |         15.4167   | NEUTRAL  | Yahoo Finance |
 | XOM        | 2026-12-24 00:00:00 |   160.16      |          6.83333  | NEUTRAL  | Yahoo Finance |
-| XRP-USD    | 2026-12-25 00:00:00 |     0.81582   |         29.6667   | NEUTRAL  | Kraken API    |
-| YFI-USD    | 2026-12-25 00:00:00 |  1452.7       |         28        | NEUTRAL  | Kraken API    |
-| ZEC-USD    | 2026-12-25 00:00:00 |   811.73      |          3.66667  | NEUTRAL  | Kraken API    |
+| XRP-USD    | 2026-12-28 00:00:00 |     0.77876   |         -5.58333  | NEUTRAL  | Kraken API    |
+| YFI-USD    | 2026-12-28 00:00:00 |  1422.6       |         -1.58333  | NEUTRAL  | Kraken API    |
+| ZEC-USD    | 2026-12-28 00:00:00 |   783.41      |          1.66667  | NEUTRAL  | Kraken API    |
+| BTC-USD    | 2026-12-28 00:00:00 | 48342.2       |        -29.0833   | SHORT    | Kraken API    |
 | CRM        | 2026-12-24 00:00:00 |   156.67      |        -33.8333   | SHORT    | Yahoo Finance |
 | HD         | 2026-12-24 00:00:00 |   332.4       |        -45.3333   | SHORT    | Yahoo Finance |
+| ICP-USD    | 2026-12-28 00:00:00 |     1.392     |        -37        | SHORT    | Kraken API    |
 | JNJ        | 2026-12-24 00:00:00 |   257.76      |        -30.4167   | SHORT    | Yahoo Finance |
 | NKE        | 2026-12-24 00:00:00 |    33.29      |        -38.5      | SHORT    | Yahoo Finance |
 | PFE        | 2026-12-24 00:00:00 |    26.71      |        -38.0833   | SHORT    | Yahoo Finance |
+| SOL-USD    | 2026-12-28 00:00:00 |    59.08      |        -21.5833   | SHORT    | Kraken API    |
 | XLB        | 2026-12-24 00:00:00 |    49.73      |        -55        | SHORT    | Yahoo Finance |
 
 ## Edge Summary
@@ -185,10 +185,10 @@ _Generated: 2026-12-25T05:53:59+00:00_
 - Symbols with trades: **161** of 161
 - Beat buy-and-hold: **37.89%** of traded symbols
 - Positive return: **31.68%** of traded symbols
-- Median strategy return: **-10.14%** (benchmark **19.73%**)
+- Median strategy return: **-8.80%** (benchmark **19.98%**)
 - Median excess vs benchmark: **-26.46%**
-- Median Sharpe: **-0.07**
-- Median exposure: **44.44%**
+- Median Sharpe: **-0.03**
+- Median exposure: **44.26%**
 
 > Edge is real only if both _beat buy-and-hold_ and _median excess_ are convincingly positive across many symbols. Treat a single high-return symbol as noise.
 
@@ -198,20 +198,20 @@ Actual capital-allocation books (not per-symbol averages). Benchmarks: `equal_we
 
 | strategy              | scope         | ann_return   | ann_vol   |   sharpe | max_drawdown   | total_return   |   avg_gross_exposure |
 |:----------------------|:--------------|:-------------|:----------|---------:|:---------------|:---------------|---------------------:|
-| equal_weight_buyhold  | full          | -2.09%       | 28.15%    |    -0.07 | -39.53%        | -16.78%        |                 1    |
-| equal_weight_buyhold  | out_of_sample | 7.73%        | 26.58%    |     0.29 | -26.95%        | 4.57%          |                 1    |
-| all_signals_ew        | full          | -16.42%      | 24.15%    |    -0.68 | -56.87%        | -44.36%        |                 1    |
-| all_signals_ew        | out_of_sample | -1.43%       | 23.64%    |    -0.06 | -22.67%        | -4.39%         |                 1    |
-| high_conf_ew          | full          | -14.66%      | 29.80%    |    -0.49 | -48.67%        | -43.88%        |                 0.89 |
-| high_conf_ew          | out_of_sample | -8.75%       | 26.31%    |    -0.33 | -31.91%        | -12.19%        |                 0.89 |
-| high_conf_voltarget   | full          | -15.11%      | 26.43%    |    -0.57 | -46.51%        | -43.02%        |                 0.89 |
-| high_conf_voltarget   | out_of_sample | -11.80%      | 21.22%    |    -0.56 | -29.43%        | -13.91%        |                 0.89 |
-| conviction_long_short | full          | -23.55%      | 22.15%    |    -1.06 | -56.27%        | -54.56%        |                 0.96 |
-| conviction_long_short | out_of_sample | -14.28%      | 18.89%    |    -0.76 | -19.00%        | -15.72%        |                 0.96 |
-| spy_buyhold           | full          | 3.12%        | 14.23%    |     0.22 | -19.52%        | 6.61%          |                 0.79 |
-| spy_buyhold           | out_of_sample | -1.91%       | 11.69%    |    -0.16 | -19.22%        | -2.72%         |                 0.79 |
-| sixty_forty           | full          | 1.02%        | 8.86%     |     0.12 | -13.73%        | 1.93%          |                 0.79 |
-| sixty_forty           | out_of_sample | -2.40%       | 7.31%     |    -0.33 | -12.66%        | -2.80%         |                 0.79 |
+| equal_weight_buyhold  | full          | -2.89%       | 28.12%    |    -0.1  | -39.53%        | -18.81%        |                 1    |
+| equal_weight_buyhold  | out_of_sample | 2.55%        | 26.65%    |     0.1  | -28.56%        | -1.06%         |                 1    |
+| all_signals_ew        | full          | -15.72%      | 24.26%    |    -0.65 | -55.31%        | -43.33%        |                 1    |
+| all_signals_ew        | out_of_sample | -4.20%       | 23.74%    |    -0.18 | -22.67%        | -7.22%         |                 1    |
+| high_conf_ew          | full          | -15.84%      | 29.91%    |    -0.53 | -49.73%        | -46.04%        |                 0.89 |
+| high_conf_ew          | out_of_sample | -6.69%       | 26.09%    |    -0.26 | -32.61%        | -10.21%        |                 0.89 |
+| high_conf_voltarget   | full          | -16.07%      | 26.50%    |    -0.61 | -47.34%        | -44.82%        |                 0.89 |
+| high_conf_voltarget   | out_of_sample | -9.50%       | 20.96%    |    -0.45 | -29.77%        | -11.76%        |                 0.89 |
+| conviction_long_short | full          | -23.92%      | 22.10%    |    -1.08 | -55.91%        | -55.20%        |                 0.96 |
+| conviction_long_short | out_of_sample | -14.14%      | 18.80%    |    -0.75 | -18.41%        | -15.62%        |                 0.96 |
+| spy_buyhold           | full          | 3.11%        | 14.20%    |     0.22 | -19.52%        | 6.61%          |                 0.79 |
+| spy_buyhold           | out_of_sample | -1.88%       | 11.67%    |    -0.16 | -19.22%        | -2.69%         |                 0.79 |
+| sixty_forty           | full          | 1.02%        | 8.84%     |     0.12 | -13.73%        | 1.93%          |                 0.79 |
+| sixty_forty           | out_of_sample | -2.36%       | 7.30%     |    -0.32 | -12.66%        | -2.77%         |                 0.79 |
 
 ## Walk-Forward Robustness
 
@@ -219,13 +219,13 @@ Each book measured across contiguous time folds (each a different regime). A boo
 
 | strategy              |   n_folds |   mean_sharpe |   median_sharpe |   min_sharpe | pct_positive_folds   | mean_return   | fold_sharpes                  |
 |:----------------------|----------:|--------------:|----------------:|-------------:|:---------------------|:--------------|:------------------------------|
-| equal_weight_buyhold  |         5 |          0.18 |           -0.19 |        -1.01 | 40.00%               | -2.48%        | 1.30;-0.37;-1.01;1.19;-0.19   |
-| all_signals_ew        |         5 |         -1.03 |           -1.76 |        -2.84 | 40.00%               | -9.14%        | -1.76;-2.84;0.78;-1.89;0.57   |
-| high_conf_ew          |         5 |         -0.55 |           -0.5  |        -2.77 | 40.00%               | -8.96%        | -0.53;-2.77;0.49;0.53;-0.50   |
-| high_conf_voltarget   |         5 |         -0.62 |           -0.13 |        -3.2  | 40.00%               | -8.79%        | -0.13;-3.20;0.41;0.85;-1.05   |
-| conviction_long_short |         5 |         -1.28 |           -1.74 |        -2.64 | 0.00%                | -14.03%       | -2.64;-1.74;-0.00;-2.01;-0.03 |
-| spy_buyhold           |         5 |          0.02 |           -0.15 |        -1.01 | 40.00%               | 1.59%         | 1.05;1.04;-0.84;-0.15;-1.01   |
-| sixty_forty           |         5 |         -0.11 |           -0.51 |        -1.19 | 40.00%               | 0.51%         | 0.86;1.08;-0.77;-0.51;-1.19   |
+| equal_weight_buyhold  |         5 |          0.14 |           -0.17 |        -0.77 | 40.00%               | -3.40%        | 1.43;-0.42;-0.77;0.62;-0.17   |
+| all_signals_ew        |         5 |         -1    |           -1.55 |        -2.53 | 40.00%               | -9.40%        | -1.85;-2.53;0.63;-1.55;0.31   |
+| high_conf_ew          |         5 |         -0.61 |           -0.47 |        -2.92 | 40.00%               | -9.49%        | -0.53;-2.92;0.52;0.36;-0.47   |
+| high_conf_voltarget   |         5 |         -0.69 |           -0.13 |        -3.31 | 40.00%               | -9.29%        | -0.13;-3.31;0.44;0.59;-1.01   |
+| conviction_long_short |         5 |         -1.28 |           -1.62 |        -2.64 | 0.00%                | -14.43%       | -2.64;-1.72;-0.21;-1.62;-0.20 |
+| spy_buyhold           |         5 |          0.05 |           -0.35 |        -1.03 | 40.00%               | 1.57%         | 1.14;0.94;-0.43;-0.35;-1.03   |
+| sixty_forty           |         5 |         -0.07 |           -0.35 |        -1.23 | 40.00%               | 0.51%         | 0.95;0.97;-0.35;-0.66;-1.23   |
 
 ## Strategy Comparison
 
@@ -233,12 +233,12 @@ Each decision rule backtested over the same data. `out_of_sample` is the most re
 
 | strategy        | scope         |   symbols | beat_benchmark_pct   | positive_pct   | median_return   | median_benchmark   | median_excess   |   median_sharpe |   total_trades |
 |:----------------|:--------------|----------:|:---------------------|:---------------|:----------------|:-------------------|:----------------|----------------:|---------------:|
-| trend           | full          |       161 | 37.89%               | 31.68%         | -10.14%         | 19.73%             | -26.46%         |           -0.07 |          11454 |
-| trend           | out_of_sample |       161 | 50.93%               | 40.99%         | -2.32%          | -4.69%             | 1.69%           |           -0.09 |           3947 |
-| mean_reversion  | full          |       157 | 42.04%               | 50.96%         | 0.09%           | 18.78%             | -18.69%         |            0.04 |           1228 |
-| mean_reversion  | out_of_sample |       131 | 61.07%               | 58.02%         | 0.31%           | -4.69%             | 4.79%           |            0.4  |            442 |
-| regime_adaptive | full          |       161 | 37.27%               | 32.92%         | -9.62%          | 19.73%             | -27.08%         |           -0.05 |          11708 |
-| regime_adaptive | out_of_sample |       161 | 50.31%               | 40.99%         | -2.60%          | -4.69%             | 1.41%           |           -0.08 |           4063 |
+| trend           | full          |       161 | 37.89%               | 31.68%         | -8.80%          | 19.98%             | -26.46%         |           -0.03 |          11424 |
+| trend           | out_of_sample |       161 | 51.55%               | 40.37%         | -2.38%          | -4.69%             | 2.66%           |           -0.05 |           3937 |
+| mean_reversion  | full          |       157 | 42.04%               | 50.32%         | 0.07%           | 18.78%             | -18.69%         |            0.02 |           1226 |
+| mean_reversion  | out_of_sample |       130 | 60.77%               | 57.69%         | 0.30%           | -4.70%             | 5.82%           |            0.39 |            440 |
+| regime_adaptive | full          |       161 | 37.27%               | 34.16%         | -8.80%          | 19.98%             | -27.08%         |           -0.02 |          11678 |
+| regime_adaptive | out_of_sample |       161 | 50.93%               | 39.75%         | -2.60%          | -4.69%             | 1.82%           |           -0.08 |           4055 |
 
 ## Signal Calibration
 
@@ -246,18 +246,18 @@ Realized forward return in the signal's direction, grouped by confidence. HIGH s
 
 | confidence_level   |   horizon |     n | mean_return   | median_return   | win_rate   |
 |:-------------------|----------:|------:|:--------------|:----------------|:-----------|
-| HIGH               |         5 |  7283 | 0.13%         | 0.08%           | 51.30%     |
-| MEDIUM             |         5 | 29737 | 0.09%         | 0.07%           | 50.79%     |
-| LOW                |         5 |  3694 | -0.13%        | -0.14%          | 48.65%     |
-| ALL                |         5 | 40714 | 0.07%         | 0.05%           | 50.69%     |
-| HIGH               |        10 |  7270 | 0.52%         | 0.14%           | 51.60%     |
-| MEDIUM             |        10 | 29557 | 0.42%         | 0.15%           | 51.36%     |
-| LOW                |        10 |  3684 | -0.07%        | -0.09%          | 49.21%     |
-| ALL                |        10 | 40511 | 0.39%         | 0.13%           | 51.21%     |
-| HIGH               |        20 |  7226 | 1.24%         | 0.23%           | 51.83%     |
-| MEDIUM             |        20 | 29111 | 1.47%         | 0.75%           | 54.33%     |
-| LOW                |        20 |  3609 | 0.55%         | 0.20%           | 50.90%     |
-| ALL                |        20 | 39946 | 1.35%         | 0.62%           | 53.57%     |
+| HIGH               |         5 |  7297 | 0.11%         | 0.07%           | 51.19%     |
+| MEDIUM             |         5 | 29689 | 0.10%         | 0.08%           | 50.91%     |
+| LOW                |         5 |  3673 | -0.10%        | -0.09%          | 48.90%     |
+| ALL                |         5 | 40659 | 0.08%         | 0.06%           | 50.78%     |
+| HIGH               |        10 |  7283 | 0.51%         | 0.13%           | 51.53%     |
+| MEDIUM             |        10 | 29529 | 0.46%         | 0.17%           | 51.52%     |
+| LOW                |        10 |  3663 | 0.03%         | -0.05%          | 49.49%     |
+| ALL                |        10 | 40475 | 0.43%         | 0.15%           | 51.34%     |
+| HIGH               |        20 |  7244 | 1.20%         | 0.23%           | 51.73%     |
+| MEDIUM             |        20 | 29110 | 1.48%         | 0.75%           | 54.34%     |
+| LOW                |        20 |  3589 | 0.57%         | 0.21%           | 50.96%     |
+| ALL                |        20 | 39943 | 1.35%         | 0.61%           | 53.56%     |
 
 ## Backtest Summary
 
@@ -268,76 +268,76 @@ Realized forward return in the signal's direction, grouped by confidence. HIGH s
 | symbol     |   trades | return   | benchmark_return   | mdd     |   sharpe | exposure   | skipped_reason   |
 |:-----------|---------:|:---------|:-------------------|:--------|---------:|:-----------|:-----------------|
 | AAPL       |       63 | -8.12%   | 65.18%             | -20.65% |    -0.07 | 44.59%     | ok               |
-| AAVE-USD   |       75 | -51.80%  | -69.43%            | -67.15% |    -0.46 | 42.53%     | ok               |
+| AAVE-USD   |       77 | -49.58%  | -68.26%            | -67.42% |    -0.42 | 41.38%     | ok               |
 | ABBV       |       64 | -16.00%  | 58.72%             | -30.52% |    -0.3  | 47.75%     | ok               |
-| ADA-USD    |       74 | -36.34%  | -85.36%            | -52.70% |    -0.27 | 48.08%     | ok               |
+| ADA-USD    |       74 | -29.50%  | -84.85%            | -52.70% |    -0.17 | 47.51%     | ok               |
 | ADBE       |       72 | -0.59%   | -58.91%            | -31.20% |     0.13 | 51.75%     | ok               |
 | AGG        |       68 | -8.07%   | -4.85%             | -10.31% |    -1.24 | 35.77%     | ok               |
-| ALGO-USD   |       86 | -22.14%  | -62.43%            | -39.38% |    -0.01 | 41.19%     | ok               |
+| ALGO-USD   |       84 | -22.41%  | -61.24%            | -39.38% |    -0.02 | 41.38%     | ok               |
 | AMAT       |       71 | -29.83%  | 63.57%             | -51.11% |    -0.16 | 50.08%     | ok               |
 | AMD        |       56 | 22.88%   | 256.85%            | -38.64% |     0.42 | 35.11%     | ok               |
 | AMGN       |       71 | -15.81%  | 46.50%             | -34.19% |    -0.27 | 50.92%     | ok               |
 | AMZN       |       83 | -59.24%  | 70.30%             | -59.00% |    -1.79 | 37.94%     | ok               |
-| APT-USD    |       72 | 9.06%    | -93.48%            | -56.14% |     0.35 | 43.68%     | ok               |
-| ARB-USD    |       75 | -21.82%  | -77.49%            | -43.39% |     0.06 | 41.38%     | ok               |
+| APT-USD    |       70 | 24.18%   | -93.04%            | -56.14% |     0.47 | 43.49%     | ok               |
+| ARB-USD    |       77 | -18.85%  | -77.80%            | -43.39% |     0.09 | 41.57%     | ok               |
 | ARKK       |       84 | -30.73%  | 95.00%             | -33.75% |    -0.45 | 43.93%     | ok               |
-| ATOM-USD   |       84 | -65.15%  | -81.08%            | -65.24% |    -1.09 | 46.93%     | ok               |
-| AVAX-USD   |       68 | -48.54%  | -76.90%            | -50.49% |    -0.6  | 39.27%     | ok               |
+| ATOM-USD   |       84 | -63.24%  | -80.65%            | -66.56% |    -1.03 | 46.74%     | ok               |
+| AVAX-USD   |       68 | -47.30%  | -76.60%            | -51.42% |    -0.57 | 38.89%     | ok               |
 | AVGO       |       68 | -13.59%  | 180.39%            | -46.33% |    -0    | 38.44%     | ok               |
 | BA         |       57 | 30.96%   | -2.88%             | -24.47% |     0.57 | 53.58%     | ok               |
 | BAC        |       82 | 2.02%    | 29.47%             | -18.32% |     0.13 | 50.25%     | ok               |
-| BCH-USD    |       84 | -23.51%  | -64.69%            | -54.04% |    -0.07 | 46.17%     | ok               |
+| BCH-USD    |       84 | -27.70%  | -67.24%            | -54.04% |    -0.13 | 45.59%     | ok               |
 | BITO       |       76 | 15.67%   | -62.38%            | -35.57% |     0.35 | 42.93%     | ok               |
 | BLK        |       81 | -14.03%  | 37.47%             | -26.90% |    -0.32 | 44.59%     | ok               |
 | BND        |       74 | -9.43%   | -4.82%             | -11.60% |    -1.48 | 36.44%     | ok               |
-| BONK-USD   |       70 | -30.44%  | -94.64%            | -41.53% |    -0.16 | 42.72%     | ok               |
-| BTC-USD    |       79 | 2.52%    | -58.62%            | -25.52% |     0.19 | 54.60%     | ok               |
+| BONK-USD   |       68 | -10.39%  | -94.71%            | -41.53% |     0.12 | 43.10%     | ok               |
+| BTC-USD    |       79 | 4.57%    | -58.90%            | -25.52% |     0.22 | 54.02%     | ok               |
 | C          |       79 | -32.65%  | 99.64%             | -35.50% |    -0.69 | 47.42%     | ok               |
 | CAT        |       68 | 47.05%   | 85.85%             | -18.46% |     0.72 | 50.58%     | ok               |
 | CL         |       58 | 7.60%    | -4.62%             | -14.32% |     0.29 | 39.27%     | ok               |
 | CMCSA      |       86 | -39.38%  | -25.49%            | -45.88% |    -0.96 | 46.76%     | ok               |
-| COMP-USD   |       97 | -23.89%  | -80.75%            | -52.17% |    -0.02 | 46.93%     | ok               |
+| COMP-USD   |       99 | -21.88%  | -80.14%            | -52.17% |     0    | 46.93%     | ok               |
 | COP        |       68 | -13.67%  | 30.29%             | -37.85% |    -0.15 | 44.09%     | ok               |
 | COST       |       57 | 5.42%    | 31.18%             | -31.32% |     0.23 | 42.60%     | ok               |
 | CRM        |       65 | -0.37%   | -34.45%            | -34.87% |     0.13 | 49.58%     | ok               |
-| CRV-USD    |       66 | 70.52%   | -86.37%            | -39.04% |     0.77 | 36.78%     | ok               |
+| CRV-USD    |       66 | 61.16%   | -87.46%            | -39.49% |     0.71 | 36.02%     | ok               |
 | CSCO       |       66 | 10.94%   | 197.79%            | -32.54% |     0.3  | 53.24%     | ok               |
 | CVX        |       73 | -17.00%  | 44.98%             | -26.59% |    -0.37 | 44.93%     | ok               |
-| DASH-USD   |       63 | -24.16%  | 19.73%             | -64.43% |     0.22 | 30.46%     | ok               |
+| DASH-USD   |       61 | -15.02%  | 27.02%             | -64.43% |     0.29 | 29.89%     | ok               |
 | DBC        |       68 | -8.80%   | 29.46%             | -24.10% |    -0.23 | 36.61%     | ok               |
 | DE         |       76 | -11.22%  | 85.95%             | -24.72% |    -0.14 | 43.09%     | ok               |
 | DIA        |       74 | -13.94%  | 30.43%             | -18.24% |    -0.76 | 40.60%     | ok               |
 | DIS        |       62 | 7.42%    | 55.24%             | -28.37% |     0.25 | 48.75%     | ok               |
-| DOGE-USD   |       72 | -50.05%  | -81.40%            | -56.23% |    -0.58 | 44.83%     | ok               |
-| DOT-USD    |       82 | -62.71%  | -87.60%            | -64.62% |    -0.74 | 41.57%     | ok               |
-| DXY-INDEX  |       40 | 1.71%    | -0.34%             | -5.13%  |     0.29 | 35.93%     | ok               |
+| DOGE-USD   |       71 | -40.79%  | -79.92%            | -54.53% |    -0.39 | 45.40%     | ok               |
+| DOT-USD    |       82 | -53.62%  | -87.14%            | -62.05% |    -0.53 | 42.15%     | ok               |
+| DXY-INDEX  |       40 | 1.99%    | -0.84%             | -5.13%  |     0.33 | 36.15%     | ok               |
 | EEM        |       68 | -5.92%   | 41.29%             | -23.19% |    -0.08 | 41.60%     | ok               |
 | EFA        |       66 | -12.65%  | 33.59%             | -14.87% |    -0.53 | 38.60%     | ok               |
 | EOG        |       74 | -32.70%  | 19.98%             | -46.72% |    -0.73 | 41.10%     | ok               |
-| ETC-USD    |       60 | -20.92%  | -79.33%            | -43.46% |    -0.16 | 36.97%     | ok               |
-| ETH-USD    |       65 | 52.38%   | -58.07%            | -30.11% |     0.71 | 47.32%     | ok               |
+| ETC-USD    |       58 | -13.47%  | -79.08%            | -42.13% |    -0.03 | 36.21%     | ok               |
+| ETH-USD    |       65 | 53.35%   | -58.29%            | -30.11% |     0.72 | 46.74%     | ok               |
 | EWJ        |       68 | -24.68%  | 41.68%             | -25.84% |    -0.84 | 36.94%     | ok               |
 | FCX        |       69 | -22.17%  | 25.23%             | -46.57% |    -0.15 | 47.75%     | ok               |
-| FET-USD    |       83 | -50.04%  | -90.06%            | -66.52% |    -0.32 | 46.17%     | ok               |
-| FIL-USD    |       63 | 1.82%    | -84.78%            | -58.54% |     0.25 | 39.27%     | ok               |
+| FET-USD    |       81 | -40.60%  | -89.87%            | -66.52% |    -0.17 | 46.36%     | ok               |
+| FIL-USD    |       61 | 10.77%   | -83.97%            | -58.54% |     0.33 | 38.31%     | ok               |
 | FXI        |       50 | -2.30%   | 26.93%             | -23.91% |     0.03 | 34.11%     | ok               |
 | GDX        |       64 | -0.19%   | 119.92%            | -34.29% |     0.14 | 43.09%     | ok               |
 | GDXJ       |       68 | -24.08%  | 124.84%            | -37.37% |    -0.21 | 43.09%     | ok               |
 | GE         |       87 | -17.11%  | 127.41%            | -33.43% |    -0.22 | 49.75%     | ok               |
 | GLD        |       52 | 9.57%    | 49.42%             | -19.12% |     0.31 | 45.42%     | ok               |
 | GOOGL      |       55 | 65.57%   | 83.93%             | -15.14% |     1.03 | 48.59%     | ok               |
-| GRT-USD    |       71 | 66.14%   | -87.48%            | -33.66% |     0.75 | 44.44%     | ok               |
+| GRT-USD    |       71 | 79.14%   | -87.32%            | -33.66% |     0.83 | 43.87%     | ok               |
 | GS         |       68 | 17.55%   | 78.46%             | -13.05% |     0.45 | 47.42%     | ok               |
-| HBAR-USD   |       46 | -42.29%  | -53.26%            | -56.47% |    -0.63 | 39.40%     | ok               |
+| HBAR-USD   |       46 | -42.29%  | -55.80%            | -56.47% |    -0.62 | 39.05%     | ok               |
 | HD         |       65 | 10.28%   | -5.03%             | -17.15% |     0.32 | 44.26%     | ok               |
 | HON        |       84 | -27.69%  | 18.78%             | -33.27% |    -0.71 | 51.25%     | ok               |
 | HYG        |       89 | -8.50%   | -1.10%             | -11.58% |    -0.99 | 37.77%     | ok               |
 | IBIT       |       46 | 103.88%  | -26.07%            | -18.95% |     1.17 | 38.31%     | ok               |
 | IBM        |       75 | -20.78%  | 55.22%             | -51.45% |    -0.19 | 50.08%     | ok               |
-| ICP-USD    |       70 | 4.61%    | -76.02%            | -46.14% |     0.31 | 39.66%     | ok               |
+| ICP-USD    |       64 | 17.27%   | -75.20%            | -46.03% |     0.41 | 38.89%     | ok               |
 | IEF        |       80 | -10.44%  | -7.21%             | -12.23% |    -1.36 | 35.77%     | ok               |
 | IEMG       |       65 | -3.86%   | 37.09%             | -24.91% |    -0.03 | 41.93%     | ok               |
-| INJ-USD    |       55 | -13.93%  | -66.13%            | -62.99% |     0.11 | 38.89%     | ok               |
+| INJ-USD    |       55 | -6.31%   | -64.58%            | -62.99% |     0.19 | 38.31%     | ok               |
 | INTC       |       72 | 8.29%    | 183.79%            | -60.60% |     0.32 | 48.92%     | ok               |
 | INTU       |       73 | -10.01%  | -52.83%            | -33.55% |    -0.02 | 46.92%     | ok               |
 | ITA        |       70 | 3.80%    | 68.49%             | -22.33% |     0.18 | 45.59%     | ok               |
@@ -345,12 +345,12 @@ Realized forward return in the signal's direction, grouped by confidence. HIGH s
 | JNJ        |       68 | 5.32%    | 59.85%             | -16.28% |     0.25 | 46.26%     | ok               |
 | JPM        |       79 | -25.50%  | 59.83%             | -32.10% |    -0.74 | 45.09%     | ok               |
 | KO         |       56 | 19.83%   | 38.14%             | -8.64%  |     0.71 | 39.10%     | ok               |
-| LDO-USD    |       72 | 38.68%   | -81.98%            | -51.13% |     0.56 | 49.62%     | ok               |
+| LDO-USD    |       70 | 87.55%   | -80.26%            | -47.94% |     0.83 | 50.00%     | ok               |
 | LIN        |       70 | -4.22%   | 14.60%             | -20.61% |    -0.08 | 40.93%     | ok               |
-| LINK-USD   |       72 | -3.70%   | -59.57%            | -35.01% |     0.17 | 42.91%     | ok               |
+| LINK-USD   |       76 | -3.89%   | -58.42%            | -35.59% |     0.18 | 42.91%     | ok               |
 | LLY        |       82 | -36.52%  | 74.11%             | -53.34% |    -0.59 | 48.25%     | ok               |
 | LRCX       |       78 | -8.93%   | 132.41%            | -54.32% |     0.12 | 44.93%     | ok               |
-| LTC-USD    |       65 | 2.80%    | -64.50%            | -31.79% |     0.23 | 49.04%     | ok               |
+| LTC-USD    |       67 | 9.73%    | -63.46%            | -30.29% |     0.31 | 48.28%     | ok               |
 | MCD        |       77 | 5.71%    | 6.92%              | -22.20% |     0.25 | 41.93%     | ok               |
 | META       |       74 | -30.94%  | 54.90%             | -44.69% |    -0.45 | 49.25%     | ok               |
 | MPC        |       68 | 20.03%   | 125.94%            | -31.13% |     0.43 | 53.08%     | ok               |
@@ -358,49 +358,49 @@ Realized forward return in the signal's direction, grouped by confidence. HIGH s
 | MS         |       69 | -1.60%   | 83.19%             | -27.79% |     0.05 | 47.09%     | ok               |
 | MSFT       |       83 | -28.30%  | 18.09%             | -34.99% |    -0.6  | 50.25%     | ok               |
 | MU         |       55 | 68.96%   | 740.73%            | -64.76% |     0.68 | 50.75%     | ok               |
-| NEAR-USD   |       69 | 82.00%   | -24.99%            | -46.14% |     0.78 | 43.30%     | ok               |
+| NEAR-USD   |       71 | 93.43%   | -25.20%            | -46.10% |     0.83 | 42.91%     | ok               |
 | NEM        |       78 | -39.87%  | 131.11%            | -41.31% |    -0.54 | 47.09%     | ok               |
 | NFLX       |       86 | -3.57%   | 9.58%              | -27.17% |     0.03 | 49.58%     | ok               |
 | NKE        |       93 | -52.89%  | -53.39%            | -54.46% |    -1    | 45.42%     | ok               |
 | NOW        |       75 | 0.47%    | -48.63%            | -42.66% |     0.21 | 50.75%     | ok               |
 | NVDA       |       79 | -18.91%  | 21.22%             | -47.95% |    -0.01 | 55.97%     | ok               |
-| OP-USD     |       68 | -11.80%  | -91.78%            | -53.52% |     0.11 | 36.40%     | ok               |
+| OP-USD     |       66 | -1.25%   | -91.59%            | -53.52% |     0.21 | 36.02%     | ok               |
 | ORCL       |       62 | 59.33%   | -6.12%             | -34.67% |     0.65 | 49.75%     | ok               |
 | OXY        |       69 | 4.63%    | -6.48%             | -28.48% |     0.2  | 46.09%     | ok               |
 | PEP        |       77 | -2.28%   | -18.45%            | -21.35% |     0    | 44.26%     | ok               |
-| PEPE-USD   |       78 | -58.20%  | -72.37%            | -67.56% |    -0.47 | 45.59%     | ok               |
+| PEPE-USD   |       75 | -48.03%  | -70.05%            | -68.88% |    -0.28 | 46.55%     | ok               |
 | PFE        |       85 | -42.11%  | -10.19%            | -48.03% |    -1.38 | 35.94%     | ok               |
 | PG         |       58 | -13.37%  | 5.02%              | -24.25% |    -0.42 | 38.94%     | ok               |
 | PM         |       79 | -16.31%  | 62.35%             | -38.30% |    -0.31 | 45.26%     | ok               |
-| POL-USD    |       83 | 11.68%   | -77.49%            | -46.25% |     0.34 | 50.00%     | ok               |
+| POL-USD    |       83 | 33.92%   | -76.04%            | -45.53% |     0.54 | 50.19%     | ok               |
 | QCOM       |       75 | -32.38%  | 4.37%              | -48.87% |    -0.31 | 39.60%     | ok               |
 | QQQ        |       72 | -2.92%   | 56.38%             | -15.84% |     0.01 | 42.10%     | ok               |
-| RENDER-USD |       92 | -56.29%  | -77.04%            | -57.91% |    -0.53 | 46.74%     | ok               |
+| RENDER-USD |       92 | -52.30%  | -76.37%            | -57.91% |    -0.45 | 46.17%     | ok               |
 | RTX        |       73 | 4.74%    | 83.54%             | -16.99% |     0.2  | 50.58%     | ok               |
 | SBUX       |       66 | -2.81%   | 44.41%             | -29.22% |     0.04 | 40.10%     | ok               |
 | SCHW       |       82 | -21.28%  | 53.38%             | -31.92% |    -0.49 | 46.26%     | ok               |
-| SHIB-USD   |       79 | -41.22%  | -78.98%            | -47.39% |    -0.47 | 50.96%     | ok               |
+| SHIB-USD   |       75 | -27.45%  | -78.15%            | -42.92% |    -0.21 | 50.96%     | ok               |
 | SHY        |       54 | -2.88%   | -1.84%             | -3.47%  |    -1.02 | 37.10%     | ok               |
-| SKY-USD    |       87 | -42.83%  | -49.54%            | -63.60% |    -0.45 | 46.36%     | ok               |
+| SKY-USD    |       87 | -46.03%  | -51.78%            | -63.60% |    -0.53 | 45.79%     | ok               |
 | SLB        |       73 | -39.09%  | 7.45%              | -53.28% |    -0.72 | 50.08%     | ok               |
 | SLV        |       68 | 40.34%   | 54.06%             | -36.45% |     0.59 | 44.76%     | ok               |
 | SMH        |       52 | 41.38%   | 110.33%            | -32.64% |     0.63 | 43.09%     | ok               |
-| SNX-USD    |       62 | -20.57%  | -84.02%            | -50.74% |    -0.06 | 34.87%     | ok               |
-| SOL-USD    |       74 | -14.70%  | -70.07%            | -45.52% |     0.07 | 59.39%     | ok               |
+| SNX-USD    |       58 | -3.83%   | -82.44%            | -50.74% |     0.16 | 34.29%     | ok               |
+| SOL-USD    |       74 | -1.22%   | -68.37%            | -45.52% |     0.22 | 59.39%     | ok               |
 | SOXX       |       59 | 37.73%   | 109.33%            | -40.34% |     0.58 | 41.76%     | ok               |
 | SPY        |       65 | -4.78%   | 43.07%             | -16.47% |    -0.11 | 45.59%     | ok               |
-| SUSHI-USD  |       89 | -69.72%  | -86.69%            | -76.89% |    -0.99 | 45.40%     | ok               |
+| SUSHI-USD  |       91 | -65.66%  | -85.75%            | -76.56% |    -0.87 | 45.21%     | ok               |
 | T          |       66 | 51.01%   | 29.24%             | -17.01% |     0.93 | 55.07%     | ok               |
 | TGT        |       60 | -7.79%   | 17.99%             | -30.20% |    -0.07 | 39.77%     | ok               |
-| TIA-USD    |       83 | -50.77%  | -88.91%            | -73.30% |    -0.33 | 42.15%     | ok               |
+| TIA-USD    |       81 | -48.76%  | -88.04%            | -73.30% |    -0.3  | 42.34%     | ok               |
 | TLT        |       76 | -20.69%  | -19.36%            | -24.66% |    -1.35 | 38.27%     | ok               |
 | TMO        |       63 | 35.88%   | 21.78%             | -18.85% |     0.71 | 53.24%     | ok               |
 | TMUS       |       72 | -5.30%   | -7.48%             | -33.05% |    -0.02 | 45.09%     | ok               |
-| TRX-USD    |       58 | 16.78%   | -9.58%             | -21.53% |     0.54 | 50.57%     | ok               |
+| TRX-USD    |       58 | 16.42%   | -10.05%            | -21.53% |     0.53 | 50.00%     | ok               |
 | TSLA       |       70 | -36.42%  | 97.87%             | -50.63% |    -0.3  | 38.44%     | ok               |
 | TXN        |       81 | -23.33%  | 62.09%             | -45.45% |    -0.22 | 47.09%     | ok               |
 | UNH        |       72 | 24.26%   | -38.53%            | -25.54% |     0.46 | 46.59%     | ok               |
-| UNI-USD    |       84 | -18.21%  | -58.07%            | -60.31% |     0.11 | 51.34%     | ok               |
+| UNI-USD    |       84 | -15.41%  | -56.85%            | -60.31% |     0.14 | 50.77%     | ok               |
 | UPS        |       72 | -25.47%  | -8.64%             | -35.46% |    -0.45 | 43.76%     | ok               |
 | USO        |       66 | -4.28%   | 85.77%             | -38.50% |     0.08 | 32.28%     | ok               |
 | VEA        |       64 | -4.15%   | 39.68%             | -16.17% |    -0.13 | 40.60%     | ok               |
@@ -410,7 +410,7 @@ Realized forward return in the signal's direction, grouped by confidence. HIGH s
 | VWO        |       78 | -14.87%  | 25.37%             | -25.04% |    -0.46 | 40.43%     | ok               |
 | VZ         |       84 | -19.25%  | 28.87%             | -31.67% |    -0.56 | 42.93%     | ok               |
 | WFC        |       90 | -24.85%  | 53.18%             | -32.56% |    -0.46 | 48.59%     | ok               |
-| WIF-USD    |       68 | -29.14%  | -90.86%            | -48.36% |    -0.02 | 44.64%     | ok               |
+| WIF-USD    |       66 | -17.20%  | -89.77%            | -46.77% |     0.11 | 44.83%     | ok               |
 | WMT        |       67 | 7.73%    | 84.51%             | -25.96% |     0.28 | 47.59%     | ok               |
 | XBI        |       58 | -5.47%   | 68.19%             | -17.66% |    -0.07 | 35.27%     | ok               |
 | XLB        |       69 | -16.41%  | 12.98%             | -22.10% |    -0.54 | 35.77%     | ok               |
@@ -419,15 +419,15 @@ Realized forward return in the signal's direction, grouped by confidence. HIGH s
 | XLF        |       80 | -10.14%  | 37.37%             | -23.61% |    -0.3  | 47.75%     | ok               |
 | XLI        |       84 | -12.49%  | 40.68%             | -23.06% |    -0.48 | 40.77%     | ok               |
 | XLK        |       48 | 27.98%   | 69.34%             | -19.09% |     0.6  | 43.76%     | ok               |
-| XLM-USD    |       77 | -41.83%  | -74.56%            | -54.58% |    -0.43 | 49.62%     | ok               |
+| XLM-USD    |       75 | -35.73%  | -74.11%            | -54.58% |    -0.32 | 49.43%     | ok               |
 | XLP        |       61 | 17.31%   | 14.56%             | -8.04%  |     0.82 | 41.26%     | ok               |
 | XLU        |       73 | -5.54%   | 20.92%             | -20.40% |    -0.2  | 40.10%     | ok               |
 | XLV        |       72 | -20.30%  | 23.60%             | -22.93% |    -0.91 | 36.61%     | ok               |
 | XLY        |       86 | -11.04%  | 39.05%             | -23.49% |    -0.28 | 46.26%     | ok               |
 | XOM        |       59 | 8.62%    | 39.55%             | -20.29% |     0.29 | 37.44%     | ok               |
-| XRP-USD    |       70 | -28.15%  | -77.03%            | -32.02% |    -0.25 | 36.59%     | ok               |
-| YFI-USD    |       76 | -48.18%  | -76.38%            | -52.03% |    -0.67 | 41.95%     | ok               |
-| ZEC-USD    |       56 | 23.56%   | 1737.32%           | -60.82% |     0.47 | 33.91%     | ok               |
+| XRP-USD    |       70 | -9.64%   | -75.22%            | -32.02% |     0.05 | 35.44%     | ok               |
+| YFI-USD    |       74 | -47.50%  | -74.20%            | -55.52% |    -0.66 | 41.95%     | ok               |
+| ZEC-USD    |       54 | 31.90%   | 1821.54%           | -60.82% |     0.52 | 33.72%     | ok               |
 
 ## AAPL Threshold Sweep
 
@@ -443,11 +443,11 @@ Realized forward return in the signal's direction, grouped by confidence. HIGH s
 
 |   threshold | return   | benchmark_return   | mdd     |   sharpe |   trades | exposure   | skipped_reason   |
 |------------:|:---------|:-------------------|:--------|---------:|---------:|:-----------|:-----------------|
-|          40 | -23.60%  | -69.43%            | -46.54% |    -0.05 |       57 | 35.82%     | ok               |
-|          15 | -34.23%  | -69.43%            | -56.67% |    -0.08 |       80 | 56.51%     | ok               |
-|          50 | -19.64%  | -69.43%            | -44.79% |    -0.08 |       50 | 22.41%     | ok               |
-|          35 | -26.80%  | -69.43%            | -50.94% |    -0.08 |       63 | 40.04%     | ok               |
-|          45 | -29.22%  | -69.43%            | -48.56% |    -0.17 |       60 | 30.08%     | ok               |
+|          40 | -15.61%  | -68.26%            | -46.54% |     0.05 |       53 | 34.87%     | ok               |
+|          50 | -11.24%  | -68.26%            | -43.20% |     0.04 |       46 | 21.46%     | ok               |
+|          15 | -27.52%  | -68.26%            | -55.62% |     0    |       80 | 56.32%     | ok               |
+|          35 | -23.59%  | -68.26%            | -51.45% |    -0.04 |       63 | 39.08%     | ok               |
+|          45 | -21.82%  | -68.26%            | -47.07% |    -0.07 |       56 | 29.12%     | ok               |
 
 ## ABBV Threshold Sweep
 
@@ -463,11 +463,11 @@ Realized forward return in the signal's direction, grouped by confidence. HIGH s
 
 |   threshold | return   | benchmark_return   | mdd     |   sharpe |   trades | exposure   | skipped_reason   |
 |------------:|:---------|:-------------------|:--------|---------:|---------:|:-----------|:-----------------|
-|          15 | -13.00%  | -85.36%            | -46.50% |     0.16 |       66 | 64.75%     | ok               |
-|          35 | -20.80%  | -85.36%            | -44.07% |    -0.04 |       64 | 41.95%     | ok               |
-|          20 | -32.68%  | -85.36%            | -53.45% |    -0.1  |       85 | 58.05%     | ok               |
-|          40 | -27.24%  | -85.36%            | -39.52% |    -0.18 |       60 | 36.40%     | ok               |
-|          50 | -23.23%  | -85.36%            | -32.15% |    -0.21 |       50 | 22.03%     | ok               |
+|          15 | -10.99%  | -84.85%            | -46.50% |     0.17 |       66 | 64.18%     | ok               |
+|          35 | -12.29%  | -84.85%            | -44.07% |     0.06 |       64 | 41.38%     | ok               |
+|          20 | -28.52%  | -84.85%            | -53.45% |    -0.05 |       85 | 57.66%     | ok               |
+|          40 | -19.42%  | -84.85%            | -39.52% |    -0.06 |       60 | 35.82%     | ok               |
+|          50 | -14.98%  | -84.85%            | -32.15% |    -0.08 |       50 | 21.46%     | ok               |
 
 ## ADBE Threshold Sweep
 
@@ -493,11 +493,11 @@ Realized forward return in the signal's direction, grouped by confidence. HIGH s
 
 |   threshold | return   | benchmark_return   | mdd     |   sharpe |   trades | exposure   | skipped_reason   |
 |------------:|:---------|:-------------------|:--------|---------:|---------:|:-----------|:-----------------|
-|          25 | -14.74%  | -62.43%            | -37.46% |     0.09 |       86 | 46.17%     | ok               |
-|          30 | -22.14%  | -62.43%            | -39.38% |    -0.01 |       86 | 41.19%     | ok               |
-|          20 | -36.49%  | -62.43%            | -43.18% |    -0.18 |       83 | 49.23%     | ok               |
-|          15 | -39.35%  | -62.43%            | -48.81% |    -0.21 |       85 | 52.68%     | ok               |
-|          35 | -46.61%  | -62.43%            | -54.61% |    -0.46 |       76 | 35.44%     | ok               |
+|          25 | -13.94%  | -61.24%            | -37.46% |     0.1  |       84 | 46.17%     | ok               |
+|          30 | -22.41%  | -61.24%            | -39.38% |    -0.02 |       84 | 41.38%     | ok               |
+|          20 | -33.63%  | -61.24%            | -42.46% |    -0.14 |       83 | 49.04%     | ok               |
+|          15 | -36.62%  | -61.24%            | -48.16% |    -0.17 |       85 | 52.49%     | ok               |
+|          35 | -46.80%  | -61.24%            | -57.29% |    -0.47 |       74 | 35.63%     | ok               |
 
 ## AMAT Threshold Sweep
 
@@ -543,21 +543,21 @@ Realized forward return in the signal's direction, grouped by confidence. HIGH s
 
 |   threshold | return   | benchmark_return   | mdd     |   sharpe |   trades | exposure   | skipped_reason   |
 |------------:|:---------|:-------------------|:--------|---------:|---------:|:-----------|:-----------------|
-|          50 | 53.60%   | -93.48%            | -21.37% |     0.81 |       46 | 19.16%     | ok               |
-|          20 | 19.86%   | -93.48%            | -56.22% |     0.45 |       86 | 57.09%     | ok               |
-|          35 | 17.35%   | -93.48%            | -47.74% |     0.41 |       72 | 39.27%     | ok               |
-|          30 | 9.06%    | -93.48%            | -56.14% |     0.35 |       72 | 43.68%     | ok               |
-|          45 | 9.22%    | -93.48%            | -46.40% |     0.31 |       64 | 26.63%     | ok               |
+|          50 | 70.25%   | -93.04%            | -21.37% |     0.98 |       44 | 19.54%     | ok               |
+|          20 | 36.46%   | -93.04%            | -56.22% |     0.55 |       84 | 56.90%     | ok               |
+|          35 | 33.61%   | -93.04%            | -47.74% |     0.54 |       70 | 39.08%     | ok               |
+|          45 | 24.36%   | -93.04%            | -46.39% |     0.47 |       62 | 26.44%     | ok               |
+|          30 | 24.18%   | -93.04%            | -56.14% |     0.47 |       70 | 43.49%     | ok               |
 
 ## ARB-USD Threshold Sweep
 
 |   threshold | return   | benchmark_return   | mdd     |   sharpe |   trades | exposure   | skipped_reason   |
 |------------:|:---------|:-------------------|:--------|---------:|---------:|:-----------|:-----------------|
-|          45 | 35.60%   | -77.49%            | -35.02% |     0.53 |       58 | 25.48%     | ok               |
-|          50 | 15.43%   | -77.49%            | -35.02% |     0.37 |       48 | 18.20%     | ok               |
-|          40 | 10.01%   | -77.49%            | -38.69% |     0.34 |       57 | 32.57%     | ok               |
-|          35 | 8.96%    | -77.49%            | -37.63% |     0.34 |       71 | 36.40%     | ok               |
-|          15 | -13.11%  | -77.49%            | -61.26% |     0.2  |       97 | 58.24%     | ok               |
+|          45 | 57.63%   | -77.80%            | -35.02% |     0.68 |       56 | 25.29%     | ok               |
+|          50 | 30.73%   | -77.80%            | -35.02% |     0.49 |       44 | 17.82%     | ok               |
+|          40 | 28.91%   | -77.80%            | -38.69% |     0.49 |       55 | 32.18%     | ok               |
+|          35 | 14.93%   | -77.80%            | -39.59% |     0.39 |       73 | 36.40%     | ok               |
+|          15 | 3.88%    | -77.80%            | -61.26% |     0.33 |       95 | 58.05%     | ok               |
 
 ## ARKK Threshold Sweep
 
@@ -573,21 +573,21 @@ Realized forward return in the signal's direction, grouped by confidence. HIGH s
 
 |   threshold | return   | benchmark_return   | mdd     |   sharpe |   trades | exposure   | skipped_reason   |
 |------------:|:---------|:-------------------|:--------|---------:|---------:|:-----------|:-----------------|
-|          15 | -34.43%  | -81.08%            | -52.10% |    -0.2  |       80 | 68.39%     | ok               |
-|          20 | -48.02%  | -81.08%            | -58.44% |    -0.47 |       94 | 59.58%     | ok               |
-|          25 | -56.89%  | -81.08%            | -58.12% |    -0.76 |       88 | 53.45%     | ok               |
-|          50 | -44.43%  | -81.08%            | -41.37% |    -0.88 |       66 | 19.73%     | ok               |
-|          45 | -53.74%  | -81.08%            | -51.84% |    -0.89 |       68 | 30.46%     | ok               |
+|          15 | -22.89%  | -80.65%            | -52.10% |    -0.04 |       78 | 68.58%     | ok               |
+|          20 | -42.38%  | -80.65%            | -58.44% |    -0.37 |       92 | 59.20%     | ok               |
+|          25 | -54.53%  | -80.65%            | -58.12% |    -0.7  |       88 | 53.26%     | ok               |
+|          35 | -55.81%  | -80.65%            | -60.58% |    -0.86 |       70 | 41.00%     | ok               |
+|          45 | -54.03%  | -80.65%            | -55.41% |    -0.9  |       68 | 30.65%     | ok               |
 
 ## AVAX-USD Threshold Sweep
 
 |   threshold | return   | benchmark_return   | mdd     |   sharpe |   trades | exposure   | skipped_reason   |
 |------------:|:---------|:-------------------|:--------|---------:|---------:|:-----------|:-----------------|
-|          50 | 30.39%   | -76.90%            | -22.06% |     0.59 |       34 | 16.28%     | ok               |
-|          40 | -0.49%   | -76.90%            | -26.35% |     0.16 |       42 | 27.01%     | ok               |
-|          45 | -3.85%   | -76.90%            | -28.62% |     0.09 |       38 | 22.80%     | ok               |
-|          35 | -15.61%  | -76.90%            | -33.05% |    -0.04 |       54 | 33.33%     | ok               |
-|          15 | -24.73%  | -76.90%            | -43.91% |    -0.07 |       75 | 53.45%     | ok               |
+|          50 | 41.09%   | -76.60%            | -22.06% |     0.73 |       32 | 16.09%     | ok               |
+|          40 | 2.76%    | -76.60%            | -26.35% |     0.2  |       42 | 26.63%     | ok               |
+|          45 | 0.74%    | -76.60%            | -28.62% |     0.16 |       36 | 22.61%     | ok               |
+|          15 | -12.38%  | -76.60%            | -43.91% |     0.09 |       75 | 53.26%     | ok               |
+|          35 | -12.85%  | -76.60%            | -33.05% |    -0    |       54 | 32.95%     | ok               |
 
 ## AVGO Threshold Sweep
 
@@ -623,11 +623,11 @@ Realized forward return in the signal's direction, grouped by confidence. HIGH s
 
 |   threshold | return   | benchmark_return   | mdd     |   sharpe |   trades | exposure   | skipped_reason   |
 |------------:|:---------|:-------------------|:--------|---------:|---------:|:-----------|:-----------------|
-|          15 | 5.03%    | -64.69%            | -45.51% |     0.29 |       84 | 55.75%     | ok               |
-|          20 | -5.24%   | -64.69%            | -45.52% |     0.18 |       78 | 52.11%     | ok               |
-|          25 | -14.75%  | -64.69%            | -48.42% |     0.06 |       80 | 48.28%     | ok               |
-|          35 | -19.38%  | -64.69%            | -57.75% |    -0.02 |       74 | 42.15%     | ok               |
-|          30 | -23.51%  | -64.69%            | -54.04% |    -0.07 |       84 | 46.17%     | ok               |
+|          15 | -6.19%   | -67.24%            | -45.51% |     0.17 |       84 | 54.98%     | ok               |
+|          20 | -15.36%  | -67.24%            | -45.82% |     0.06 |       78 | 51.34%     | ok               |
+|          25 | -23.85%  | -67.24%            | -51.26% |    -0.06 |       80 | 47.51%     | ok               |
+|          35 | -23.79%  | -67.24%            | -57.75% |    -0.08 |       74 | 41.57%     | ok               |
+|          30 | -27.70%  | -67.24%            | -54.04% |    -0.13 |       84 | 45.59%     | ok               |
 
 ## BITO Threshold Sweep
 
@@ -663,21 +663,21 @@ Realized forward return in the signal's direction, grouped by confidence. HIGH s
 
 |   threshold | return   | benchmark_return   | mdd     |   sharpe |   trades | exposure   | skipped_reason   |
 |------------:|:---------|:-------------------|:--------|---------:|---------:|:-----------|:-----------------|
-|          50 | 46.51%   | -94.64%            | -25.05% |     0.72 |       40 | 17.43%     | ok               |
-|          15 | -1.81%   | -94.64%            | -44.52% |     0.29 |       67 | 59.96%     | ok               |
-|          45 | -2.99%   | -94.64%            | -31.12% |     0.14 |       60 | 23.56%     | ok               |
-|          40 | -6.49%   | -94.64%            | -36.29% |     0.13 |       54 | 33.14%     | ok               |
-|          35 | -13.85%  | -94.64%            | -40.25% |     0.05 |       54 | 38.12%     | ok               |
+|          50 | 57.23%   | -94.71%            | -25.05% |     0.82 |       38 | 17.24%     | ok               |
+|          45 | 4.11%    | -94.71%            | -31.12% |     0.24 |       58 | 23.37%     | ok               |
+|          40 | 0.35%    | -94.71%            | -36.27% |     0.21 |       52 | 32.95%     | ok               |
+|          15 | -13.42%  | -94.71%            | -53.35% |     0.19 |       66 | 59.77%     | ok               |
+|          35 | -4.80%   | -94.71%            | -38.46% |     0.16 |       54 | 38.31%     | ok               |
 
 ## BTC-USD Threshold Sweep
 
 |   threshold | return   | benchmark_return   | mdd     |   sharpe |   trades | exposure   | skipped_reason   |
 |------------:|:---------|:-------------------|:--------|---------:|---------:|:-----------|:-----------------|
-|          35 | 63.90%   | -58.62%            | -21.12% |     1.01 |       60 | 43.68%     | ok               |
-|          40 | 46.05%   | -58.62%            | -17.26% |     0.84 |       52 | 36.78%     | ok               |
-|          45 | 23.96%   | -58.62%            | -18.66% |     0.55 |       42 | 31.03%     | ok               |
-|          30 | 22.18%   | -58.62%            | -22.34% |     0.48 |       74 | 49.81%     | ok               |
-|          15 | 7.48%    | -58.62%            | -29.40% |     0.27 |       87 | 68.39%     | ok               |
+|          35 | 67.17%   | -58.90%            | -21.12% |     1.05 |       60 | 43.10%     | ok               |
+|          40 | 48.97%   | -58.90%            | -17.26% |     0.88 |       52 | 36.21%     | ok               |
+|          45 | 26.43%   | -58.90%            | -18.66% |     0.59 |       42 | 30.46%     | ok               |
+|          30 | 24.62%   | -58.90%            | -22.34% |     0.51 |       74 | 49.23%     | ok               |
+|          15 | 8.30%    | -58.90%            | -29.40% |     0.28 |       88 | 68.01%     | ok               |
 
 ## C Threshold Sweep
 
@@ -723,11 +723,11 @@ Realized forward return in the signal's direction, grouped by confidence. HIGH s
 
 |   threshold | return   | benchmark_return   | mdd     |   sharpe |   trades | exposure   | skipped_reason   |
 |------------:|:---------|:-------------------|:--------|---------:|---------:|:-----------|:-----------------|
-|          30 | -23.89%  | -80.75%            | -52.17% |    -0.02 |       97 | 46.93%     | ok               |
-|          50 | -22.95%  | -80.75%            | -44.44% |    -0.18 |       46 | 20.50%     | ok               |
-|          25 | -44.31%  | -80.75%            | -62.17% |    -0.31 |      104 | 55.75%     | ok               |
-|          20 | -47.17%  | -80.75%            | -62.86% |    -0.34 |      108 | 62.07%     | ok               |
-|          15 | -54.72%  | -80.75%            | -69.21% |    -0.43 |      108 | 67.05%     | ok               |
+|          30 | -21.88%  | -80.14%            | -52.17% |     0    |       99 | 46.93%     | ok               |
+|          50 | -23.75%  | -80.14%            | -44.44% |    -0.19 |       46 | 20.50%     | ok               |
+|          20 | -38.95%  | -80.14%            | -62.86% |    -0.2  |      108 | 62.26%     | ok               |
+|          25 | -38.50%  | -80.14%            | -62.17% |    -0.21 |      102 | 55.36%     | ok               |
+|          15 | -47.50%  | -80.14%            | -69.21% |    -0.3  |      106 | 67.24%     | ok               |
 
 ## COP Threshold Sweep
 
@@ -763,11 +763,11 @@ Realized forward return in the signal's direction, grouped by confidence. HIGH s
 
 |   threshold | return   | benchmark_return   | mdd     |   sharpe |   trades | exposure   | skipped_reason   |
 |------------:|:---------|:-------------------|:--------|---------:|---------:|:-----------|:-----------------|
-|          30 | 70.52%   | -86.37%            | -39.04% |     0.77 |       66 | 36.78%     | ok               |
-|          35 | 46.80%   | -86.37%            | -38.75% |     0.64 |       62 | 31.61%     | ok               |
-|          40 | 42.52%   | -86.37%            | -38.68% |     0.61 |       52 | 28.35%     | ok               |
-|          25 | 36.85%   | -86.37%            | -49.99% |     0.55 |       69 | 41.57%     | ok               |
-|          20 | 22.56%   | -86.37%            | -56.11% |     0.44 |       71 | 44.64%     | ok               |
+|          30 | 61.16%   | -87.46%            | -39.49% |     0.71 |       66 | 36.02%     | ok               |
+|          35 | 48.69%   | -87.46%            | -37.68% |     0.65 |       60 | 30.84%     | ok               |
+|          40 | 37.79%   | -87.46%            | -38.45% |     0.57 |       50 | 27.39%     | ok               |
+|          25 | 29.34%   | -87.46%            | -50.92% |     0.49 |       69 | 40.80%     | ok               |
+|          20 | 19.31%   | -87.46%            | -55.63% |     0.42 |       73 | 44.44%     | ok               |
 
 ## CSCO Threshold Sweep
 
@@ -793,11 +793,11 @@ Realized forward return in the signal's direction, grouped by confidence. HIGH s
 
 |   threshold | return   | benchmark_return   | mdd     |   sharpe |   trades | exposure   | skipped_reason   |
 |------------:|:---------|:-------------------|:--------|---------:|---------:|:-----------|:-----------------|
-|          50 | 97.54%   | 19.73%             | -43.46% |     0.81 |       42 | 16.48%     | ok               |
-|          40 | 54.47%   | 19.73%             | -42.64% |     0.61 |       54 | 25.29%     | ok               |
-|          45 | 35.40%   | 19.73%             | -46.93% |     0.51 |       48 | 19.73%     | ok               |
-|          25 | -16.55%  | 19.73%             | -64.14% |     0.28 |       71 | 32.95%     | ok               |
-|          30 | -24.16%  | 19.73%             | -64.43% |     0.22 |       63 | 30.46%     | ok               |
+|          50 | 116.04%  | 27.02%             | -43.46% |     0.88 |       40 | 16.28%     | ok               |
+|          40 | 72.80%   | 27.02%             | -42.64% |     0.69 |       52 | 24.90%     | ok               |
+|          45 | 51.47%   | 27.02%             | -46.93% |     0.6  |       46 | 19.35%     | ok               |
+|          25 | -5.92%   | 27.02%             | -64.14% |     0.36 |       69 | 32.57%     | ok               |
+|          30 | -15.02%  | 27.02%             | -64.43% |     0.29 |       61 | 29.89%     | ok               |
 
 ## DBC Threshold Sweep
 
@@ -843,31 +843,31 @@ Realized forward return in the signal's direction, grouped by confidence. HIGH s
 
 |   threshold | return   | benchmark_return   | mdd     |   sharpe |   trades | exposure   | skipped_reason   |
 |------------:|:---------|:-------------------|:--------|---------:|---------:|:-----------|:-----------------|
-|          15 | -44.27%  | -81.40%            | -54.83% |    -0.31 |       86 | 60.54%     | ok               |
-|          20 | -42.31%  | -81.40%            | -54.51% |    -0.33 |       81 | 54.41%     | ok               |
-|          50 | -30.71%  | -81.40%            | -44.28% |    -0.34 |       58 | 18.58%     | ok               |
-|          25 | -50.27%  | -81.40%            | -55.10% |    -0.54 |       76 | 50.19%     | ok               |
-|          30 | -50.05%  | -81.40%            | -56.23% |    -0.58 |       72 | 44.83%     | ok               |
+|          15 | -29.21%  | -79.92%            | -52.71% |    -0.09 |       81 | 61.69%     | ok               |
+|          50 | -19.27%  | -79.92%            | -43.06% |    -0.14 |       56 | 18.01%     | ok               |
+|          20 | -31.17%  | -79.92%            | -52.81% |    -0.15 |       80 | 55.94%     | ok               |
+|          25 | -38.29%  | -79.92%            | -50.56% |    -0.31 |       73 | 51.72%     | ok               |
+|          40 | -37.11%  | -79.92%            | -55.60% |    -0.39 |       60 | 31.80%     | ok               |
 
 ## DOT-USD Threshold Sweep
 
 |   threshold | return   | benchmark_return   | mdd     |   sharpe |   trades | exposure   | skipped_reason   |
 |------------:|:---------|:-------------------|:--------|---------:|---------:|:-----------|:-----------------|
-|          15 | -62.51%  | -87.60%            | -75.42% |    -0.52 |       78 | 57.28%     | ok               |
-|          40 | -49.73%  | -87.60%            | -53.38% |    -0.69 |       60 | 29.50%     | ok               |
-|          50 | -44.03%  | -87.60%            | -53.14% |    -0.7  |       54 | 18.01%     | ok               |
-|          20 | -65.98%  | -87.60%            | -68.53% |    -0.74 |       89 | 52.49%     | ok               |
-|          30 | -62.71%  | -87.60%            | -64.62% |    -0.74 |       82 | 41.57%     | ok               |
+|          15 | -53.21%  | -87.14%            | -72.45% |    -0.34 |       74 | 57.09%     | ok               |
+|          30 | -53.62%  | -87.14%            | -62.05% |    -0.53 |       82 | 42.15%     | ok               |
+|          20 | -57.55%  | -87.14%            | -64.73% |    -0.54 |       85 | 52.30%     | ok               |
+|          50 | -41.38%  | -87.14%            | -51.97% |    -0.61 |       54 | 19.73%     | ok               |
+|          40 | -46.12%  | -87.14%            | -53.38% |    -0.61 |       58 | 29.69%     | ok               |
 
 ## DXY-INDEX Threshold Sweep
 
 |   threshold | return   | benchmark_return   | mdd     |   sharpe |   trades | exposure   | skipped_reason   |
 |------------:|:---------|:-------------------|:--------|---------:|---------:|:-----------|:-----------------|
-|          50 | 1.71%    | -0.34%             | -5.13%  |     0.29 |       40 | 35.93%     | ok               |
-|          40 | 0.12%    | -0.34%             | -6.15%  |     0.04 |       64 | 51.30%     | ok               |
-|          45 | -0.69%   | -0.34%             | -6.67%  |    -0.08 |       62 | 42.64%     | ok               |
-|          30 | -2.27%   | -0.34%             | -9.65%  |    -0.25 |       76 | 61.69%     | ok               |
-|          15 | -3.11%   | -0.34%             | -11.87% |    -0.28 |       89 | 75.97%     | ok               |
+|          50 | 1.99%    | -0.84%             | -5.13%  |     0.33 |       40 | 36.15%     | ok               |
+|          40 | 0.39%    | -0.84%             | -6.15%  |     0.07 |       64 | 51.52%     | ok               |
+|          45 | -0.42%   | -0.84%             | -6.67%  |    -0.04 |       62 | 42.86%     | ok               |
+|          15 | -2.10%   | -0.84%             | -11.87% |    -0.18 |       89 | 75.97%     | ok               |
+|          30 | -2.01%   | -0.84%             | -9.65%  |    -0.21 |       76 | 61.90%     | ok               |
 
 ## EEM Threshold Sweep
 
@@ -903,21 +903,21 @@ Realized forward return in the signal's direction, grouped by confidence. HIGH s
 
 |   threshold | return   | benchmark_return   | mdd     |   sharpe |   trades | exposure   | skipped_reason   |
 |------------:|:---------|:-------------------|:--------|---------:|---------:|:-----------|:-----------------|
-|          35 | -16.37%  | -79.33%            | -40.44% |    -0.09 |       52 | 33.52%     | ok               |
-|          30 | -20.92%  | -79.33%            | -43.46% |    -0.16 |       60 | 36.97%     | ok               |
-|          40 | -26.58%  | -79.33%            | -38.21% |    -0.35 |       54 | 27.20%     | ok               |
-|          50 | -23.69%  | -79.33%            | -30.03% |    -0.37 |       32 | 17.82%     | ok               |
-|          45 | -27.71%  | -79.33%            | -31.39% |    -0.42 |       38 | 21.46%     | ok               |
+|          35 | -8.50%   | -79.08%            | -39.03% |     0.03 |       50 | 32.76%     | ok               |
+|          30 | -13.47%  | -79.08%            | -42.13% |    -0.03 |       58 | 36.21%     | ok               |
+|          40 | -19.67%  | -79.08%            | -36.75% |    -0.21 |       52 | 26.44%     | ok               |
+|          50 | -18.44%  | -79.08%            | -30.03% |    -0.26 |       32 | 17.24%     | ok               |
+|          45 | -22.74%  | -79.08%            | -31.39% |    -0.32 |       38 | 20.88%     | ok               |
 
 ## ETH-USD Threshold Sweep
 
 |   threshold | return   | benchmark_return   | mdd     |   sharpe |   trades | exposure   | skipped_reason   |
 |------------:|:---------|:-------------------|:--------|---------:|---------:|:-----------|:-----------------|
-|          35 | 52.38%   | -58.07%            | -30.11% |     0.71 |       65 | 47.32%     | ok               |
-|          30 | 25.63%   | -58.07%            | -32.89% |     0.47 |       67 | 55.17%     | ok               |
-|          40 | 21.92%   | -58.07%            | -33.11% |     0.44 |       64 | 39.08%     | ok               |
-|          25 | 8.64%    | -58.07%            | -40.90% |     0.31 |       69 | 59.96%     | ok               |
-|          15 | 5.50%    | -58.07%            | -42.74% |     0.29 |       83 | 72.99%     | ok               |
+|          35 | 53.35%   | -58.29%            | -30.11% |     0.72 |       65 | 46.74%     | ok               |
+|          30 | 28.19%   | -58.29%            | -32.89% |     0.49 |       67 | 54.79%     | ok               |
+|          40 | 22.69%   | -58.29%            | -33.11% |     0.45 |       64 | 38.51%     | ok               |
+|          25 | 11.93%   | -58.29%            | -40.90% |     0.34 |       69 | 59.58%     | ok               |
+|          50 | 11.11%   | -58.29%            | -31.38% |     0.32 |       68 | 27.59%     | ok               |
 
 ## EWJ Threshold Sweep
 
@@ -943,21 +943,21 @@ Realized forward return in the signal's direction, grouped by confidence. HIGH s
 
 |   threshold | return   | benchmark_return   | mdd     |   sharpe |   trades | exposure   | skipped_reason   |
 |------------:|:---------|:-------------------|:--------|---------:|---------:|:-----------|:-----------------|
-|          15 | 39.59%   | -90.06%            | -59.58% |     0.56 |       73 | 62.07%     | ok               |
-|          20 | -35.17%  | -90.06%            | -66.17% |    -0.04 |       90 | 56.90%     | ok               |
-|          25 | -37.64%  | -90.06%            | -65.31% |    -0.09 |       85 | 51.15%     | ok               |
-|          30 | -50.04%  | -90.06%            | -66.52% |    -0.32 |       83 | 46.17%     | ok               |
-|          45 | -49.17%  | -90.06%            | -51.74% |    -0.62 |       56 | 22.80%     | ok               |
+|          15 | 58.95%   | -89.87%            | -59.58% |     0.66 |       71 | 61.69%     | ok               |
+|          20 | -28.54%  | -89.87%            | -66.17% |     0.03 |       88 | 56.70%     | ok               |
+|          25 | -27.66%  | -89.87%            | -65.31% |     0.03 |       83 | 51.15%     | ok               |
+|          30 | -40.60%  | -89.87%            | -66.52% |    -0.17 |       81 | 46.36%     | ok               |
+|          45 | -43.97%  | -89.87%            | -51.74% |    -0.52 |       54 | 22.61%     | ok               |
 
 ## FIL-USD Threshold Sweep
 
 |   threshold | return   | benchmark_return   | mdd     |   sharpe |   trades | exposure   | skipped_reason   |
 |------------:|:---------|:-------------------|:--------|---------:|---------:|:-----------|:-----------------|
-|          30 | 1.82%    | -84.78%            | -58.54% |     0.25 |       63 | 39.27%     | ok               |
-|          25 | -22.80%  | -84.78%            | -70.65% |     0.02 |       76 | 43.87%     | ok               |
-|          40 | -17.14%  | -84.78%            | -57.60% |    -0    |       50 | 29.69%     | ok               |
-|          15 | -31.52%  | -84.78%            | -72.01% |    -0.05 |       91 | 54.21%     | ok               |
-|          35 | -21.98%  | -84.78%            | -61.90% |    -0.06 |       62 | 33.33%     | ok               |
+|          30 | 10.77%   | -83.97%            | -58.54% |     0.33 |       61 | 38.31%     | ok               |
+|          40 | -10.46%  | -83.97%            | -57.60% |     0.08 |       46 | 29.12%     | ok               |
+|          25 | -17.51%  | -83.97%            | -70.65% |     0.07 |       76 | 43.10%     | ok               |
+|          15 | -24.05%  | -83.97%            | -71.48% |     0.04 |       95 | 54.02%     | ok               |
+|          35 | -15.08%  | -83.97%            | -61.90% |     0.03 |       56 | 32.57%     | ok               |
 
 ## FXI Threshold Sweep
 
@@ -1023,11 +1023,11 @@ Realized forward return in the signal's direction, grouped by confidence. HIGH s
 
 |   threshold | return   | benchmark_return   | mdd     |   sharpe |   trades | exposure   | skipped_reason   |
 |------------:|:---------|:-------------------|:--------|---------:|---------:|:-----------|:-----------------|
-|          15 | 90.53%   | -87.48%            | -35.73% |     0.85 |       70 | 61.11%     | ok               |
-|          35 | 77.67%   | -87.48%            | -28.36% |     0.84 |       62 | 38.70%     | ok               |
-|          30 | 66.14%   | -87.48%            | -33.66% |     0.75 |       71 | 44.44%     | ok               |
-|          25 | 63.32%   | -87.48%            | -35.82% |     0.72 |       78 | 49.81%     | ok               |
-|          45 | 54.01%   | -87.48%            | -30.03% |     0.72 |       48 | 25.29%     | ok               |
+|          35 | 96.85%   | -87.32%            | -28.36% |     0.96 |       62 | 38.31%     | ok               |
+|          15 | 105.44%  | -87.32%            | -35.73% |     0.92 |       70 | 60.54%     | ok               |
+|          30 | 79.14%   | -87.32%            | -33.66% |     0.83 |       71 | 43.87%     | ok               |
+|          45 | 68.10%   | -87.32%            | -30.00% |     0.83 |       44 | 25.10%     | ok               |
+|          25 | 76.11%   | -87.32%            | -35.82% |     0.79 |       78 | 49.23%     | ok               |
 
 ## GS Threshold Sweep
 
@@ -1043,11 +1043,11 @@ Realized forward return in the signal's direction, grouped by confidence. HIGH s
 
 |   threshold | return   | benchmark_return   | mdd     |   sharpe |   trades | exposure   | skipped_reason   |
 |------------:|:---------|:-------------------|:--------|---------:|---------:|:-----------|:-----------------|
-|          15 | -29.69%  | -53.26%            | -58.64% |    -0.26 |       62 | 57.61%     | ok               |
-|          45 | -26.35%  | -53.26%            | -49.09% |    -0.36 |       30 | 25.67%     | ok               |
-|          40 | -27.95%  | -53.26%            | -51.16% |    -0.39 |       34 | 30.75%     | ok               |
-|          20 | -37.81%  | -53.26%            | -63.19% |    -0.45 |       65 | 52.24%     | ok               |
-|          35 | -31.95%  | -53.26%            | -56.01% |    -0.47 |       32 | 35.22%     | ok               |
+|          15 | -30.92%  | -55.80%            | -58.64% |    -0.29 |       62 | 57.10%     | ok               |
+|          45 | -26.35%  | -55.80%            | -49.09% |    -0.36 |       30 | 25.44%     | ok               |
+|          40 | -27.95%  | -55.80%            | -51.16% |    -0.39 |       34 | 30.47%     | ok               |
+|          20 | -37.81%  | -55.80%            | -63.19% |    -0.45 |       65 | 51.78%     | ok               |
+|          35 | -31.95%  | -55.80%            | -56.01% |    -0.47 |       32 | 34.91%     | ok               |
 
 ## HD Threshold Sweep
 
@@ -1103,11 +1103,11 @@ Realized forward return in the signal's direction, grouped by confidence. HIGH s
 
 |   threshold | return   | benchmark_return   | mdd     |   sharpe |   trades | exposure   | skipped_reason   |
 |------------:|:---------|:-------------------|:--------|---------:|---------:|:-----------|:-----------------|
-|          30 | 4.61%    | -76.02%            | -46.14% |     0.31 |       70 | 39.66%     | ok               |
-|          35 | -7.04%   | -76.02%            | -53.90% |     0.15 |       62 | 34.48%     | ok               |
-|          40 | -11.49%  | -76.02%            | -50.34% |     0.09 |       60 | 30.65%     | ok               |
-|          20 | -34.84%  | -76.02%            | -69.26% |    -0.02 |       83 | 48.28%     | ok               |
-|          15 | -40.44%  | -76.02%            | -65.60% |    -0.07 |       81 | 52.30%     | ok               |
+|          30 | 17.27%   | -75.20%            | -46.03% |     0.41 |       64 | 38.89%     | ok               |
+|          35 | 7.63%    | -75.20%            | -52.30% |     0.3  |       60 | 33.91%     | ok               |
+|          40 | 7.64%    | -75.20%            | -46.01% |     0.3  |       56 | 29.89%     | ok               |
+|          20 | -29.58%  | -75.20%            | -69.58% |     0.04 |       81 | 47.13%     | ok               |
+|          15 | -32.19%  | -75.20%            | -65.95% |     0.03 |       79 | 51.72%     | ok               |
 
 ## IEF Threshold Sweep
 
@@ -1133,11 +1133,11 @@ Realized forward return in the signal's direction, grouped by confidence. HIGH s
 
 |   threshold | return   | benchmark_return   | mdd     |   sharpe |   trades | exposure   | skipped_reason   |
 |------------:|:---------|:-------------------|:--------|---------:|---------:|:-----------|:-----------------|
-|          40 | 23.39%   | -66.13%            | -35.85% |     0.45 |       44 | 32.95%     | ok               |
-|          35 | 16.15%   | -66.13%            | -46.78% |     0.39 |       54 | 36.02%     | ok               |
-|          45 | 6.26%    | -66.13%            | -38.47% |     0.28 |       52 | 27.39%     | ok               |
-|          30 | -13.93%  | -66.13%            | -62.99% |     0.11 |       55 | 38.89%     | ok               |
-|          25 | -15.70%  | -66.13%            | -58.29% |     0.11 |       59 | 42.15%     | ok               |
+|          40 | 34.31%   | -64.58%            | -35.85% |     0.53 |       44 | 32.38%     | ok               |
+|          35 | 26.43%   | -64.58%            | -46.78% |     0.47 |       54 | 35.44%     | ok               |
+|          45 | 19.57%   | -64.58%            | -38.47% |     0.41 |       50 | 27.01%     | ok               |
+|          30 | -6.31%   | -64.58%            | -62.99% |     0.19 |       55 | 38.31%     | ok               |
+|          25 | -8.24%   | -64.58%            | -58.29% |     0.18 |       59 | 41.57%     | ok               |
 
 ## INTC Threshold Sweep
 
@@ -1213,11 +1213,11 @@ Realized forward return in the signal's direction, grouped by confidence. HIGH s
 
 |   threshold | return   | benchmark_return   | mdd     |   sharpe |   trades | exposure   | skipped_reason   |
 |------------:|:---------|:-------------------|:--------|---------:|---------:|:-----------|:-----------------|
-|          15 | 181.91%  | -81.98%            | -43.31% |     1.12 |       78 | 63.03%     | ok               |
-|          20 | 110.46%  | -81.98%            | -45.41% |     0.9  |       77 | 57.66%     | ok               |
-|          25 | 89.17%   | -81.98%            | -49.38% |     0.81 |       78 | 54.60%     | ok               |
-|          30 | 38.68%   | -81.98%            | -51.13% |     0.56 |       72 | 49.62%     | ok               |
-|          50 | 21.26%   | -81.98%            | -39.71% |     0.44 |       54 | 19.54%     | ok               |
+|          15 | 294.42%  | -80.26%            | -38.70% |     1.38 |       76 | 63.60%     | ok               |
+|          20 | 203.60%  | -80.26%            | -41.80% |     1.2  |       75 | 58.62%     | ok               |
+|          25 | 145.93%  | -80.26%            | -46.04% |     1.03 |       74 | 55.56%     | ok               |
+|          30 | 87.55%   | -80.26%            | -47.94% |     0.83 |       70 | 50.00%     | ok               |
+|          50 | 26.68%   | -80.26%            | -39.71% |     0.49 |       56 | 20.50%     | ok               |
 
 ## LIN Threshold Sweep
 
@@ -1233,11 +1233,11 @@ Realized forward return in the signal's direction, grouped by confidence. HIGH s
 
 |   threshold | return   | benchmark_return   | mdd     |   sharpe |   trades | exposure   | skipped_reason   |
 |------------:|:---------|:-------------------|:--------|---------:|---------:|:-----------|:-----------------|
-|          35 | 1.97%    | -59.57%            | -37.64% |     0.23 |       64 | 38.51%     | ok               |
-|          45 | 2.87%    | -59.57%            | -35.24% |     0.23 |       54 | 30.46%     | ok               |
-|          40 | 1.90%    | -59.57%            | -36.88% |     0.22 |       54 | 33.52%     | ok               |
-|          30 | -3.70%   | -59.57%            | -35.01% |     0.17 |       72 | 42.91%     | ok               |
-|          50 | -1.83%   | -59.57%            | -31.29% |     0.16 |       50 | 24.52%     | ok               |
+|          45 | 10.64%   | -58.42%            | -35.24% |     0.32 |       54 | 29.89%     | ok               |
+|          40 | 9.60%    | -58.42%            | -36.88% |     0.31 |       54 | 32.95%     | ok               |
+|          35 | 3.59%    | -58.42%            | -37.64% |     0.25 |       66 | 38.31%     | ok               |
+|          50 | 5.58%    | -58.42%            | -31.29% |     0.25 |       50 | 23.95%     | ok               |
+|          30 | -3.89%   | -58.42%            | -35.59% |     0.18 |       76 | 42.91%     | ok               |
 
 ## LLY Threshold Sweep
 
@@ -1263,11 +1263,11 @@ Realized forward return in the signal's direction, grouped by confidence. HIGH s
 
 |   threshold | return   | benchmark_return   | mdd     |   sharpe |   trades | exposure   | skipped_reason   |
 |------------:|:---------|:-------------------|:--------|---------:|---------:|:-----------|:-----------------|
-|          45 | 4.79%    | -64.50%            | -36.44% |     0.24 |       54 | 32.57%     | ok               |
-|          30 | 2.80%    | -64.50%            | -31.79% |     0.23 |       65 | 49.04%     | ok               |
-|          35 | 3.46%    | -64.50%            | -34.70% |     0.23 |       64 | 43.10%     | ok               |
-|          25 | 2.19%    | -64.50%            | -34.74% |     0.23 |       65 | 51.92%     | ok               |
-|          15 | 0.25%    | -64.50%            | -46.92% |     0.22 |       79 | 62.26%     | ok               |
+|          35 | 12.12%   | -63.46%            | -33.25% |     0.34 |       64 | 41.95%     | ok               |
+|          45 | 11.10%   | -63.46%            | -36.44% |     0.32 |       54 | 31.80%     | ok               |
+|          30 | 9.73%    | -63.46%            | -30.29% |     0.31 |       67 | 48.28%     | ok               |
+|          25 | 7.52%    | -63.46%            | -33.29% |     0.29 |       65 | 51.53%     | ok               |
+|          15 | 3.05%    | -63.46%            | -46.99% |     0.25 |       81 | 62.07%     | ok               |
 
 ## MCD Threshold Sweep
 
@@ -1343,11 +1343,11 @@ Realized forward return in the signal's direction, grouped by confidence. HIGH s
 
 |   threshold | return   | benchmark_return   | mdd     |   sharpe |   trades | exposure   | skipped_reason   |
 |------------:|:---------|:-------------------|:--------|---------:|---------:|:-----------|:-----------------|
-|          50 | 147.90%  | -24.99%            | -34.04% |     1.13 |       32 | 22.41%     | ok               |
-|          40 | 153.49%  | -24.99%            | -45.29% |     1.08 |       46 | 32.18%     | ok               |
-|          45 | 119.98%  | -24.99%            | -50.05% |     0.97 |       48 | 27.97%     | ok               |
-|          30 | 82.00%   | -24.99%            | -46.14% |     0.78 |       69 | 43.30%     | ok               |
-|          35 | 75.26%   | -24.99%            | -51.57% |     0.76 |       64 | 36.59%     | ok               |
+|          50 | 176.91%  | -25.20%            | -34.04% |     1.24 |       30 | 22.03%     | ok               |
+|          40 | 169.21%  | -25.20%            | -45.29% |     1.14 |       46 | 31.61%     | ok               |
+|          45 | 133.63%  | -25.20%            | -50.05% |     1.02 |       48 | 27.39%     | ok               |
+|          30 | 93.43%   | -25.20%            | -46.10% |     0.83 |       71 | 42.91%     | ok               |
+|          35 | 86.27%   | -25.20%            | -51.53% |     0.81 |       66 | 36.21%     | ok               |
 
 ## NEM Threshold Sweep
 
@@ -1403,11 +1403,11 @@ Realized forward return in the signal's direction, grouped by confidence. HIGH s
 
 |   threshold | return   | benchmark_return   | mdd     |   sharpe |   trades | exposure   | skipped_reason   |
 |------------:|:---------|:-------------------|:--------|---------:|---------:|:-----------|:-----------------|
-|          50 | 57.21%   | -91.78%            | -30.63% |     0.85 |       34 | 12.07%     | ok               |
-|          45 | 63.48%   | -91.78%            | -28.24% |     0.81 |       40 | 17.43%     | ok               |
-|          40 | 41.49%   | -91.78%            | -43.68% |     0.6  |       46 | 25.48%     | ok               |
-|          35 | -1.17%   | -91.78%            | -56.85% |     0.2  |       56 | 30.84%     | ok               |
-|          30 | -11.80%  | -91.78%            | -53.52% |     0.11 |       68 | 36.40%     | ok               |
+|          45 | 89.98%   | -91.59%            | -28.24% |     1.02 |       38 | 17.24%     | ok               |
+|          50 | 57.21%   | -91.59%            | -30.63% |     0.85 |       34 | 12.07%     | ok               |
+|          40 | 64.71%   | -91.59%            | -43.68% |     0.79 |       44 | 25.48%     | ok               |
+|          35 | 10.64%   | -91.59%            | -56.85% |     0.32 |       54 | 30.46%     | ok               |
+|          30 | -1.25%   | -91.59%            | -53.52% |     0.21 |       66 | 36.02%     | ok               |
 
 ## ORCL Threshold Sweep
 
@@ -1443,11 +1443,11 @@ Realized forward return in the signal's direction, grouped by confidence. HIGH s
 
 |   threshold | return   | benchmark_return   | mdd     |   sharpe |   trades | exposure   | skipped_reason   |
 |------------:|:---------|:-------------------|:--------|---------:|---------:|:-----------|:-----------------|
-|          15 | -53.35%  | -72.37%            | -65.53% |    -0.22 |       81 | 60.54%     | ok               |
-|          20 | -55.84%  | -72.37%            | -65.60% |    -0.35 |       89 | 55.75%     | ok               |
-|          30 | -58.20%  | -72.37%            | -67.56% |    -0.47 |       78 | 45.59%     | ok               |
-|          25 | -65.82%  | -72.37%            | -70.97% |    -0.62 |       90 | 50.38%     | ok               |
-|          50 | -52.24%  | -72.37%            | -53.48% |    -0.64 |       68 | 25.29%     | ok               |
+|          15 | -48.65%  | -70.05%            | -66.19% |    -0.15 |       81 | 61.11%     | ok               |
+|          20 | -47.58%  | -70.05%            | -66.98% |    -0.21 |       87 | 56.70%     | ok               |
+|          30 | -48.03%  | -70.05%            | -68.88% |    -0.28 |       75 | 46.55%     | ok               |
+|          25 | -57.50%  | -70.05%            | -72.15% |    -0.44 |       87 | 51.34%     | ok               |
+|          35 | -54.97%  | -70.05%            | -69.38% |    -0.5  |       68 | 42.53%     | ok               |
 
 ## PFE Threshold Sweep
 
@@ -1483,11 +1483,11 @@ Realized forward return in the signal's direction, grouped by confidence. HIGH s
 
 |   threshold | return   | benchmark_return   | mdd     |   sharpe |   trades | exposure   | skipped_reason   |
 |------------:|:---------|:-------------------|:--------|---------:|---------:|:-----------|:-----------------|
-|          20 | 17.49%   | -77.49%            | -48.58% |     0.4  |       83 | 59.58%     | ok               |
-|          25 | 17.57%   | -77.49%            | -46.25% |     0.4  |       75 | 55.56%     | ok               |
-|          15 | 15.91%   | -77.49%            | -48.61% |     0.39 |       88 | 65.33%     | ok               |
-|          30 | 11.68%   | -77.49%            | -46.25% |     0.34 |       83 | 50.00%     | ok               |
-|          40 | -2.04%   | -77.49%            | -36.40% |     0.16 |       62 | 33.33%     | ok               |
+|          25 | 36.57%   | -76.04%            | -45.53% |     0.55 |       75 | 55.56%     | ok               |
+|          30 | 33.92%   | -76.04%            | -45.53% |     0.54 |       83 | 50.19%     | ok               |
+|          15 | 23.31%   | -76.04%            | -48.61% |     0.45 |       91 | 65.71%     | ok               |
+|          20 | 21.45%   | -76.04%            | -48.58% |     0.43 |       84 | 59.39%     | ok               |
+|          40 | 18.73%   | -76.04%            | -35.54% |     0.4  |       60 | 33.33%     | ok               |
 
 ## QCOM Threshold Sweep
 
@@ -1513,11 +1513,11 @@ Realized forward return in the signal's direction, grouped by confidence. HIGH s
 
 |   threshold | return   | benchmark_return   | mdd     |   sharpe |   trades | exposure   | skipped_reason   |
 |------------:|:---------|:-------------------|:--------|---------:|---------:|:-----------|:-----------------|
-|          15 | 21.72%   | -77.04%            | -44.97% |     0.46 |       86 | 63.60%     | ok               |
-|          20 | 2.00%    | -77.04%            | -51.80% |     0.3  |       93 | 58.43%     | ok               |
-|          25 | -22.99%  | -77.04%            | -51.59% |     0.04 |       89 | 52.30%     | ok               |
-|          30 | -56.29%  | -77.04%            | -57.91% |    -0.53 |       92 | 46.74%     | ok               |
-|          40 | -58.30%  | -77.04%            | -59.04% |    -0.72 |       84 | 33.72%     | ok               |
+|          15 | 40.33%   | -76.37%            | -44.97% |     0.57 |       88 | 63.60%     | ok               |
+|          20 | 12.01%   | -76.37%            | -51.80% |     0.38 |       95 | 58.05%     | ok               |
+|          25 | -15.97%  | -76.37%            | -51.59% |     0.11 |       89 | 51.72%     | ok               |
+|          30 | -52.30%  | -76.37%            | -57.91% |    -0.45 |       92 | 46.17%     | ok               |
+|          35 | -57.86%  | -76.37%            | -61.39% |    -0.65 |       86 | 40.42%     | ok               |
 
 ## RTX Threshold Sweep
 
@@ -1553,11 +1553,11 @@ Realized forward return in the signal's direction, grouped by confidence. HIGH s
 
 |   threshold | return   | benchmark_return   | mdd     |   sharpe |   trades | exposure   | skipped_reason   |
 |------------:|:---------|:-------------------|:--------|---------:|---------:|:-----------|:-----------------|
-|          15 | -16.31%  | -78.98%            | -42.11% |     0.02 |       80 | 68.01%     | ok               |
-|          20 | -23.32%  | -78.98%            | -46.22% |    -0.08 |       78 | 61.88%     | ok               |
-|          35 | -28.53%  | -78.98%            | -36.29% |    -0.25 |       73 | 44.06%     | ok               |
-|          40 | -29.08%  | -78.98%            | -33.94% |    -0.3  |       62 | 35.25%     | ok               |
-|          25 | -38.90%  | -78.98%            | -44.22% |    -0.38 |       82 | 57.09%     | ok               |
+|          15 | -1.85%   | -78.15%            | -38.40% |     0.19 |       78 | 67.82%     | ok               |
+|          20 | -10.06%  | -78.15%            | -42.55% |     0.09 |       76 | 61.69%     | ok               |
+|          40 | -13.43%  | -78.15%            | -33.09% |    -0.04 |       62 | 35.25%     | ok               |
+|          35 | -15.82%  | -78.15%            | -34.45% |    -0.05 |       69 | 43.87%     | ok               |
+|          25 | -28.35%  | -78.15%            | -40.42% |    -0.2  |       80 | 56.90%     | ok               |
 
 ## SHY Threshold Sweep
 
@@ -1573,11 +1573,11 @@ Realized forward return in the signal's direction, grouped by confidence. HIGH s
 
 |   threshold | return   | benchmark_return   | mdd     |   sharpe |   trades | exposure   | skipped_reason   |
 |------------:|:---------|:-------------------|:--------|---------:|---------:|:-----------|:-----------------|
-|          15 | -43.98%  | -49.54%            | -65.72% |    -0.4  |       83 | 57.09%     | ok               |
-|          35 | -38.65%  | -49.54%            | -60.94% |    -0.41 |       78 | 38.31%     | ok               |
-|          30 | -42.83%  | -49.54%            | -63.60% |    -0.45 |       87 | 46.36%     | ok               |
-|          25 | -48.00%  | -49.54%            | -66.89% |    -0.54 |       78 | 49.23%     | ok               |
-|          40 | -44.17%  | -49.54%            | -63.28% |    -0.56 |       66 | 34.87%     | ok               |
+|          15 | -44.94%  | -51.78%            | -64.20% |    -0.42 |       83 | 57.09%     | ok               |
+|          35 | -42.08%  | -51.78%            | -60.94% |    -0.49 |       78 | 37.74%     | ok               |
+|          30 | -46.03%  | -51.78%            | -63.60% |    -0.53 |       87 | 45.79%     | ok               |
+|          25 | -50.91%  | -51.78%            | -66.89% |    -0.61 |       78 | 48.66%     | ok               |
+|          40 | -47.30%  | -51.78%            | -63.28% |    -0.64 |       66 | 34.29%     | ok               |
 
 ## SLB Threshold Sweep
 
@@ -1613,21 +1613,21 @@ Realized forward return in the signal's direction, grouped by confidence. HIGH s
 
 |   threshold | return   | benchmark_return   | mdd     |   sharpe |   trades | exposure   | skipped_reason   |
 |------------:|:---------|:-------------------|:--------|---------:|---------:|:-----------|:-----------------|
-|          35 | 4.52%    | -84.02%            | -42.92% |     0.25 |       52 | 28.35%     | ok               |
-|          20 | -3.11%   | -84.02%            | -53.03% |     0.2  |       73 | 44.44%     | ok               |
-|          40 | -0.42%   | -84.02%            | -27.16% |     0.15 |       48 | 23.75%     | ok               |
-|          15 | -19.60%  | -84.02%            | -54.74% |     0.02 |       76 | 49.43%     | ok               |
-|          30 | -20.57%  | -84.02%            | -50.74% |    -0.06 |       62 | 34.87%     | ok               |
+|          20 | 21.91%   | -82.44%            | -53.03% |     0.44 |       69 | 43.68%     | ok               |
+|          35 | 19.92%   | -82.44%            | -41.29% |     0.42 |       50 | 27.97%     | ok               |
+|          40 | 14.25%   | -82.44%            | -25.07% |     0.36 |       46 | 23.37%     | ok               |
+|          30 | -3.83%   | -82.44%            | -50.74% |     0.16 |       58 | 34.29%     | ok               |
+|          15 | -9.35%   | -82.44%            | -54.74% |     0.14 |       74 | 48.85%     | ok               |
 
 ## SOL-USD Threshold Sweep
 
 |   threshold | return   | benchmark_return   | mdd     |   sharpe |   trades | exposure   | skipped_reason   |
 |------------:|:---------|:-------------------|:--------|---------:|---------:|:-----------|:-----------------|
-|          40 | 24.13%   | -70.07%            | -38.67% |     0.46 |       56 | 40.23%     | ok               |
-|          35 | 2.08%    | -70.07%            | -44.32% |     0.24 |       70 | 46.36%     | ok               |
-|          15 | -6.26%   | -70.07%            | -45.15% |     0.18 |       77 | 64.75%     | ok               |
-|          45 | -5.17%   | -70.07%            | -42.89% |     0.11 |       54 | 32.95%     | ok               |
-|          20 | -14.70%  | -70.07%            | -45.52% |     0.07 |       74 | 59.39%     | ok               |
+|          40 | 36.76%   | -68.37%            | -38.67% |     0.58 |       56 | 39.66%     | ok               |
+|          35 | 16.42%   | -68.37%            | -44.32% |     0.39 |       70 | 46.17%     | ok               |
+|          15 | 6.44%    | -68.37%            | -45.15% |     0.3  |       77 | 64.56%     | ok               |
+|          45 | 4.49%    | -68.37%            | -42.66% |     0.24 |       54 | 32.38%     | ok               |
+|          20 | -1.22%   | -68.37%            | -45.52% |     0.22 |       74 | 59.39%     | ok               |
 
 ## SOXX Threshold Sweep
 
@@ -1653,11 +1653,11 @@ Realized forward return in the signal's direction, grouped by confidence. HIGH s
 
 |   threshold | return   | benchmark_return   | mdd     |   sharpe |   trades | exposure   | skipped_reason   |
 |------------:|:---------|:-------------------|:--------|---------:|---------:|:-----------|:-----------------|
-|          15 | -66.15%  | -86.69%            | -78.12% |    -0.67 |       87 | 57.66%     | ok               |
-|          35 | -58.94%  | -86.69%            | -67.75% |    -0.75 |       79 | 39.08%     | ok               |
-|          40 | -58.64%  | -86.69%            | -60.91% |    -0.86 |       72 | 32.76%     | ok               |
-|          20 | -71.21%  | -86.69%            | -77.48% |    -0.94 |       88 | 52.87%     | ok               |
-|          50 | -51.32%  | -86.69%            | -47.23% |    -0.97 |       66 | 14.56%     | ok               |
+|          50 | -32.55%  | -85.75%            | -35.73% |    -0.44 |       68 | 16.09%     | ok               |
+|          15 | -61.61%  | -85.75%            | -77.80% |    -0.57 |       89 | 57.47%     | ok               |
+|          35 | -54.38%  | -85.75%            | -68.51% |    -0.65 |       79 | 38.89%     | ok               |
+|          40 | -51.85%  | -85.75%            | -60.00% |    -0.69 |       70 | 32.76%     | ok               |
+|          45 | -50.30%  | -85.75%            | -57.29% |    -0.75 |       70 | 23.56%     | ok               |
 
 ## T Threshold Sweep
 
@@ -1683,11 +1683,11 @@ Realized forward return in the signal's direction, grouped by confidence. HIGH s
 
 |   threshold | return   | benchmark_return   | mdd     |   sharpe |   trades | exposure   | skipped_reason   |
 |------------:|:---------|:-------------------|:--------|---------:|---------:|:-----------|:-----------------|
-|          15 | -30.06%  | -88.91%            | -66.82% |     0.06 |       92 | 59.58%     | ok               |
-|          35 | -31.52%  | -88.91%            | -66.58% |    -0.14 |       70 | 35.63%     | ok               |
-|          25 | -41.17%  | -88.91%            | -69.36% |    -0.14 |       84 | 46.93%     | ok               |
-|          20 | -50.52%  | -88.91%            | -68.67% |    -0.24 |       90 | 52.87%     | ok               |
-|          30 | -50.77%  | -88.91%            | -73.30% |    -0.33 |       83 | 42.15%     | ok               |
+|          15 | -14.19%  | -88.04%            | -66.82% |     0.2  |       88 | 59.20%     | ok               |
+|          35 | -24.38%  | -88.04%            | -66.58% |    -0.04 |       70 | 36.02%     | ok               |
+|          20 | -39.30%  | -88.04%            | -68.67% |    -0.09 |       86 | 52.49%     | ok               |
+|          25 | -41.17%  | -88.04%            | -69.36% |    -0.14 |       84 | 46.93%     | ok               |
+|          45 | -27.17%  | -88.04%            | -60.64% |    -0.18 |       56 | 22.61%     | ok               |
 
 ## TLT Threshold Sweep
 
@@ -1723,11 +1723,11 @@ Realized forward return in the signal's direction, grouped by confidence. HIGH s
 
 |   threshold | return   | benchmark_return   | mdd     |   sharpe |   trades | exposure   | skipped_reason   |
 |------------:|:---------|:-------------------|:--------|---------:|---------:|:-----------|:-----------------|
-|          40 | 16.38%   | -9.58%             | -19.01% |     0.55 |       54 | 40.61%     | ok               |
-|          30 | 16.78%   | -9.58%             | -21.53% |     0.54 |       58 | 50.57%     | ok               |
-|          35 | 16.33%   | -9.58%             | -20.38% |     0.53 |       58 | 47.70%     | ok               |
-|          20 | 15.09%   | -9.58%             | -24.45% |     0.46 |       56 | 57.66%     | ok               |
-|          25 | 11.48%   | -9.58%             | -25.48% |     0.39 |       60 | 54.21%     | ok               |
+|          30 | 16.42%   | -10.05%            | -21.53% |     0.53 |       58 | 50.00%     | ok               |
+|          35 | 15.97%   | -10.05%            | -20.38% |     0.52 |       58 | 47.13%     | ok               |
+|          40 | 15.15%   | -10.05%            | -19.01% |     0.52 |       54 | 39.85%     | ok               |
+|          20 | 14.45%   | -10.05%            | -24.64% |     0.45 |       57 | 57.28%     | ok               |
+|          25 | 10.97%   | -10.05%            | -25.59% |     0.38 |       62 | 53.83%     | ok               |
 
 ## TSLA Threshold Sweep
 
@@ -1763,11 +1763,11 @@ Realized forward return in the signal's direction, grouped by confidence. HIGH s
 
 |   threshold | return   | benchmark_return   | mdd     |   sharpe |   trades | exposure   | skipped_reason   |
 |------------:|:---------|:-------------------|:--------|---------:|---------:|:-----------|:-----------------|
-|          50 | 105.78%  | -58.07%            | -22.21% |     1.01 |       54 | 26.05%     | ok               |
-|          45 | 76.86%   | -58.07%            | -31.03% |     0.81 |       60 | 33.91%     | ok               |
-|          40 | 47.17%   | -58.07%            | -44.12% |     0.62 |       68 | 41.19%     | ok               |
-|          35 | 31.15%   | -58.07%            | -48.64% |     0.51 |       66 | 46.36%     | ok               |
-|          25 | -6.90%   | -58.07%            | -61.61% |     0.23 |       82 | 55.56%     | ok               |
+|          50 | 95.14%   | -56.85%            | -22.21% |     0.96 |       52 | 25.29%     | ok               |
+|          45 | 67.62%   | -56.85%            | -30.17% |     0.76 |       60 | 33.14%     | ok               |
+|          40 | 37.76%   | -56.85%            | -43.84% |     0.56 |       68 | 40.04%     | ok               |
+|          35 | 29.45%   | -56.85%            | -48.64% |     0.5  |       68 | 45.59%     | ok               |
+|          25 | -5.82%   | -56.85%            | -62.04% |     0.24 |       84 | 55.36%     | ok               |
 
 ## UPS Threshold Sweep
 
@@ -1863,11 +1863,11 @@ Realized forward return in the signal's direction, grouped by confidence. HIGH s
 
 |   threshold | return   | benchmark_return   | mdd     |   sharpe |   trades | exposure   | skipped_reason   |
 |------------:|:---------|:-------------------|:--------|---------:|---------:|:-----------|:-----------------|
-|          20 | 16.40%   | -90.86%            | -36.82% |     0.41 |       75 | 51.72%     | ok               |
-|          25 | -14.14%  | -90.86%            | -44.74% |     0.16 |       69 | 47.51%     | ok               |
-|          15 | -23.88%  | -90.86%            | -41.20% |     0.08 |       87 | 55.94%     | ok               |
-|          30 | -29.14%  | -90.86%            | -48.36% |    -0.02 |       68 | 44.64%     | ok               |
-|          35 | -29.12%  | -90.86%            | -52.57% |    -0.11 |       66 | 38.31%     | ok               |
+|          20 | 30.39%   | -89.77%            | -36.82% |     0.5  |       73 | 52.30%     | ok               |
+|          25 | -0.80%   | -89.77%            | -44.74% |     0.27 |       67 | 47.89%     | ok               |
+|          15 | -14.99%  | -89.77%            | -38.06% |     0.17 |       85 | 56.32%     | ok               |
+|          30 | -17.20%  | -89.77%            | -46.77% |     0.11 |       66 | 44.83%     | ok               |
+|          35 | -17.42%  | -89.77%            | -49.47% |     0.04 |       64 | 38.31%     | ok               |
 
 ## WMT Threshold Sweep
 
@@ -1953,11 +1953,11 @@ Realized forward return in the signal's direction, grouped by confidence. HIGH s
 
 |   threshold | return   | benchmark_return   | mdd     |   sharpe |   trades | exposure   | skipped_reason   |
 |------------:|:---------|:-------------------|:--------|---------:|---------:|:-----------|:-----------------|
-|          15 | -38.05%  | -74.56%            | -61.51% |    -0.27 |       72 | 61.49%     | ok               |
-|          25 | -35.76%  | -74.56%            | -49.14% |    -0.3  |       71 | 52.87%     | ok               |
-|          40 | -36.07%  | -74.56%            | -48.64% |    -0.39 |       64 | 34.29%     | ok               |
-|          30 | -41.83%  | -74.56%            | -54.58% |    -0.43 |       77 | 49.62%     | ok               |
-|          35 | -41.70%  | -74.56%            | -54.63% |    -0.46 |       68 | 43.87%     | ok               |
+|          15 | -31.56%  | -74.11%            | -61.51% |    -0.17 |       70 | 61.30%     | ok               |
+|          25 | -29.03%  | -74.11%            | -49.14% |    -0.19 |       69 | 52.68%     | ok               |
+|          40 | -28.48%  | -74.11%            | -47.99% |    -0.26 |       62 | 34.29%     | ok               |
+|          30 | -35.73%  | -74.11%            | -54.58% |    -0.32 |       75 | 49.43%     | ok               |
+|          35 | -35.60%  | -74.11%            | -54.63% |    -0.35 |       66 | 43.68%     | ok               |
 
 ## XLP Threshold Sweep
 
@@ -2013,28 +2013,28 @@ Realized forward return in the signal's direction, grouped by confidence. HIGH s
 
 |   threshold | return   | benchmark_return   | mdd     |   sharpe |   trades | exposure   | skipped_reason   |
 |------------:|:---------|:-------------------|:--------|---------:|---------:|:-----------|:-----------------|
-|          20 | -14.78%  | -77.03%            | -37.30% |     0.03 |       76 | 57.09%     | ok               |
-|          15 | -18.85%  | -77.03%            | -38.27% |    -0.01 |       79 | 61.88%     | ok               |
-|          35 | -18.67%  | -77.03%            | -34.08% |    -0.06 |       78 | 45.21%     | ok               |
-|          30 | -28.01%  | -77.03%            | -34.26% |    -0.19 |       73 | 50.77%     | ok               |
-|          45 | -25.46%  | -77.03%            | -32.85% |    -0.21 |       60 | 30.27%     | ok               |
+|          35 | 4.97%    | -75.22%            | -34.08% |     0.25 |       78 | 44.25%     | ok               |
+|          20 | -6.87%   | -75.22%            | -37.30% |     0.13 |       76 | 56.90%     | ok               |
+|          15 | -11.32%  | -75.22%            | -38.27% |     0.08 |       79 | 61.69%     | ok               |
+|          40 | -9.64%   | -75.22%            | -32.02% |     0.05 |       70 | 35.44%     | ok               |
+|          30 | -14.35%  | -75.22%            | -34.26% |     0.01 |       71 | 50.00%     | ok               |
 
 ## YFI-USD Threshold Sweep
 
 |   threshold | return   | benchmark_return   | mdd     |   sharpe |   trades | exposure   | skipped_reason   |
 |------------:|:---------|:-------------------|:--------|---------:|---------:|:-----------|:-----------------|
-|          25 | -41.61%  | -76.38%            | -57.00% |    -0.45 |       80 | 47.89%     | ok               |
-|          15 | -51.75%  | -76.38%            | -62.57% |    -0.6  |       88 | 58.62%     | ok               |
-|          20 | -51.77%  | -76.38%            | -65.08% |    -0.64 |       84 | 52.87%     | ok               |
-|          30 | -48.18%  | -76.38%            | -52.03% |    -0.67 |       76 | 41.95%     | ok               |
-|          35 | -50.80%  | -76.38%            | -50.69% |    -0.82 |       68 | 36.78%     | ok               |
+|          25 | -41.64%  | -74.20%            | -60.13% |    -0.45 |       79 | 47.89%     | ok               |
+|          15 | -50.26%  | -74.20%            | -65.30% |    -0.56 |       85 | 58.43%     | ok               |
+|          20 | -50.28%  | -74.20%            | -67.63% |    -0.61 |       81 | 52.68%     | ok               |
+|          40 | -41.00%  | -74.20%            | -44.53% |    -0.63 |       60 | 28.74%     | ok               |
+|          30 | -47.50%  | -74.20%            | -55.52% |    -0.66 |       74 | 41.95%     | ok               |
 
 ## ZEC-USD Threshold Sweep
 
 |   threshold | return   | benchmark_return   | mdd     |   sharpe |   trades | exposure   | skipped_reason   |
 |------------:|:---------|:-------------------|:--------|---------:|---------:|:-----------|:-----------------|
-|          50 | 148.31%  | 1737.32%           | -41.34% |     0.96 |       38 | 22.99%     | ok               |
-|          45 | 141.00%  | 1737.32%           | -39.84% |     0.92 |       44 | 26.63%     | ok               |
-|          40 | 80.07%   | 1737.32%           | -54.22% |     0.71 |       50 | 29.50%     | ok               |
-|          35 | 35.26%   | 1737.32%           | -58.17% |     0.53 |       54 | 31.23%     | ok               |
-|          30 | 23.56%   | 1737.32%           | -60.82% |     0.47 |       56 | 33.91%     | ok               |
+|          50 | 159.58%  | 1821.54%           | -41.34% |     1    |       38 | 22.99%     | ok               |
+|          45 | 157.28%  | 1821.54%           | -39.84% |     0.97 |       42 | 26.44%     | ok               |
+|          40 | 92.24%   | 1821.54%           | -54.22% |     0.76 |       48 | 29.31%     | ok               |
+|          35 | 44.40%   | 1821.54%           | -58.17% |     0.57 |       52 | 31.03%     | ok               |
+|          30 | 31.90%   | 1821.54%           | -60.82% |     0.52 |       54 | 33.72%     | ok               |
